@@ -1,0 +1,6 @@
+source;share/jackal_waypoints/hook/pythonpath.ps1
+source;share/jackal_waypoints/hook/pythonpath.dsv
+source;share/jackal_waypoints/hook/pythonpath.sh
+source;share/jackal_waypoints/hook/ament_prefix_path.ps1
+source;share/jackal_waypoints/hook/ament_prefix_path.dsv
+source;share/jackal_waypoints/hook/ament_prefix_path.sh

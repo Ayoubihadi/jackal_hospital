@@ -1,0 +1,106 @@
+[0.068s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_manipulators_description -DCMAKE_INSTALL_PREFIX=/home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description
+[0.936s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.937s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.937s] -- Configuring done (0.3s)
+[0.937s] -- Generating done (0.0s)
+[0.937s] -- Build files have been written to: /home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description
+[0.943s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_manipulators_description -DCMAKE_INSTALL_PREFIX=/home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description
+[0.944s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description -- -j12 -l12
+[1.002s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description -- -j12 -l12
+[1.003s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description
+[1.013s] -- Install configuration: ""
+[1.013s] -- Execute custom install script
+[1.014s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/urdf/arm/franka.urdf.xacro
+[1.015s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/urdf/arm/kinova_gen3_6dof.urdf.xacro
+[1.015s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/urdf/arm/kinova_gen3_7dof.urdf.xacro
+[1.016s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/urdf/arm/kinova_gen3_lite.urdf.xacro
+[1.016s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/urdf/arm/universal_robots.urdf.xacro
+[1.016s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/urdf/gripper/franka_gripper.urdf.xacro
+[1.016s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/urdf/gripper/kinova_2f_lite.urdf.xacro
+[1.017s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/urdf/gripper/robotiq_2f_140.urdf.xacro
+[1.017s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/urdf/gripper/robotiq_2f_85.urdf.xacro
+[1.017s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/urdf/lift/ewellix.urdf.xacro
+[1.024s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/franka/control.yaml
+[1.025s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/franka/initial_positions.yaml
+[1.029s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/franka/joint_limits.yaml
+[1.029s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/franka/moveit_controllers.yaml
+[1.030s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_6dof/control.yaml
+[1.030s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_6dof/initial_positions.yaml
+[1.031s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_6dof/joint_limits.yaml
+[1.031s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_6dof/moveit_controllers.yaml
+[1.033s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_7dof/control.yaml
+[1.033s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_7dof/initial_positions.yaml
+[1.034s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_7dof/joint_limits.yaml
+[1.034s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_7dof/moveit_controllers.yaml
+[1.034s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_lite/control.yaml
+[1.034s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_lite/initial_positions.yaml
+[1.034s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_lite/joint_limits.yaml
+[1.034s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/kinova_gen3_lite/moveit_controllers.yaml
+[1.035s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/universal_robots/control.yaml
+[1.036s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/universal_robots/initial_positions.yaml
+[1.036s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/universal_robots/joint_limits.yaml
+[1.036s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/arm/universal_robots/moveit_controllers.yaml
+[1.036s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/franka_gripper/control.yaml
+[1.036s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/franka_gripper/gazebo_control.yaml
+[1.038s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/franka_gripper/initial_positions.yaml
+[1.038s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/franka_gripper/joint_limits.yaml
+[1.038s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/franka_gripper/moveit_controllers.yaml
+[1.039s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/kinova_2f_lite/control.yaml
+[1.039s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/kinova_2f_lite/initial_positions.yaml
+[1.039s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/kinova_2f_lite/joint_limits.yaml
+[1.040s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/kinova_2f_lite/moveit_controllers.yaml
+[1.040s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/robotiq_2f_140/control.yaml
+[1.041s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/robotiq_2f_140/initial_positions.yaml
+[1.049s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/robotiq_2f_140/joint_limits.yaml
+[1.049s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/robotiq_2f_140/moveit_controllers.yaml
+[1.049s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/robotiq_2f_85/control.yaml
+[1.050s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/robotiq_2f_85/initial_positions.yaml
+[1.050s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/robotiq_2f_85/joint_limits.yaml
+[1.050s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/gripper/robotiq_2f_85/moveit_controllers.yaml
+[1.050s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/lift/ewellix/control.yaml
+[1.050s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/lift/ewellix/control_jpc.yaml
+[1.050s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/lift/ewellix/control_jtc.yaml
+[1.050s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/lift/ewellix/initial_positions.yaml
+[1.050s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/lift/ewellix/joint_limits.yaml
+[1.051s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/lift/ewellix/moveit_controllers.yaml
+[1.052s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/lift/ewellix/moveit_controllers_jpc.yaml
+[1.052s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/config/lift/ewellix/moveit_controllers_jtc.yaml
+[1.053s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/srdf/arm/franka.srdf.xacro
+[1.056s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/srdf/arm/kinova_gen3_6dof.srdf.xacro
+[1.056s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/srdf/arm/kinova_gen3_7dof.srdf.xacro
+[1.056s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/srdf/arm/kinova_gen3_lite.srdf.xacro
+[1.056s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/srdf/arm/universal_robots.srdf.xacro
+[1.056s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/srdf/gripper/franka_gripper.srdf.xacro
+[1.056s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/srdf/gripper/kinova_2f_lite.srdf.xacro
+[1.057s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/srdf/gripper/robotiq_2f_140.srdf.xacro
+[1.057s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/srdf/gripper/robotiq_2f_85.srdf.xacro
+[1.057s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/srdf/lift/ewellix.srdf.xacro
+[1.057s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/launch/description.launch.py
+[1.057s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_base_link.stl
+[1.057s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_base_link_collision.stl
+[1.057s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_coupling.stl
+[1.058s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_coupling_collision.stl
+[1.062s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_inner_finger.stl
+[1.065s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_inner_finger_collision.stl
+[1.066s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_inner_knuckle.stl
+[1.066s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_inner_knuckle_collision.stl
+[1.066s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_outer_finger.stl
+[1.066s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_outer_finger_collision.stl
+[1.067s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_outer_knuckle.stl
+[1.068s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/meshes/gripper/robotiq_2f_140_outer_knuckle_collision.stl
+[1.068s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/ament_index/resource_index/package_run_dependencies/clearpath_manipulators_description
+[1.069s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/ament_index/resource_index/parent_prefix_path/clearpath_manipulators_description
+[1.069s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/environment/ament_prefix_path.sh
+[1.069s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/environment/ament_prefix_path.dsv
+[1.069s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/environment/path.sh
+[1.069s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/environment/path.dsv
+[1.069s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/local_setup.bash
+[1.070s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/local_setup.sh
+[1.070s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/local_setup.zsh
+[1.071s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/local_setup.dsv
+[1.071s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/package.dsv
+[1.071s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/ament_index/resource_index/packages/clearpath_manipulators_description
+[1.072s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/cmake/clearpath_manipulators_descriptionConfig.cmake
+[1.072s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/cmake/clearpath_manipulators_descriptionConfig-version.cmake
+[1.072s] -- Up-to-date symlink: /home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description/share/clearpath_manipulators_description/package.xml
+[1.074s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description

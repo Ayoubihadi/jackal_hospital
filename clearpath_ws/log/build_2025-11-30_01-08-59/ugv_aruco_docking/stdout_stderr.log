@@ -1,0 +1,91 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+-- Found image_transport: 5.1.7 (/opt/ros/jazzy/share/image_transport/cmake)
+-- Found OpenCV: /usr (found version "4.6.0") 
+-- Found tf2_ros: 0.36.16 (/opt/ros/jazzy/share/tf2_ros/cmake)
+-- Found tf2_eigen: 0.36.16 (/opt/ros/jazzy/share/tf2_eigen/cmake)
+-- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+-- Configuring done (1.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/hayoubi23/clearpath_ws/build/ugv_aruco_docking
+[ 83%] [32mBuilding CXX object CMakeFiles/docking_node.dir/src/aruco_marker_detector.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/docking_node.dir/src/docking_node.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/docking_node.dir/src/aruco_kalman_filter.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/docking_node.dir/src/utils.cpp.o[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/docking_node.dir/src/PD_controller.cpp.o[0m
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:525:41:[m[K [01;31m[Kerror: [m[K‘[01m[KTwistStamped[m[K’ is not a member of ‘[01m[Kgeometry_msgs::msg[m[K’
+  525 |   rclcpp::Publisher<geometry_msgs::msg::[01;31m[KTwistStamped[m[K>::SharedPtr pub_cmd_st_;
+      |                                         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:525:53:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  525 |   rclcpp::Publisher<geometry_msgs::msg::TwistStamped[01;31m[K>[m[K::SharedPtr pub_cmd_st_;
+      |                                                     [01;31m[K^[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:525:56:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  525 |   rclcpp::Publisher<geometry_msgs::msg::TwistStamped>::[01;31m[KSharedPtr[m[K pub_cmd_st_;
+      |                                                        [01;31m[K^~~~~~~~~[m[K
+      |                                                                 [32m[K;[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:525:66:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_cmd_st_[m[K’ does not name a type
+  525 |   rclcpp::Publisher<geometry_msgs::msg::TwistStamped>::SharedPtr [01;31m[Kpub_cmd_st_[m[K;
+      |                                                                  [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:[m[K In constructor ‘[01m[KDockingNode::[01;32m[KDockingNode[m[K()[m[K’:
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:507:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_cmd_st_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpub_cmd_[m[K’?
+  507 |     if (cmd_vel_is_stamped_) [01;31m[Kpub_cmd_st_[m[K = create_publisher<geometry_msgs::msg::TwistStamped>(cmd_vel_topic_, 10);
+      |                              [01;31m[K^~~~~~~~~~~[m[K
+      |                              [32m[Kpub_cmd_[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:507:81:[m[K [01;31m[Kerror: [m[K‘[01m[KTwistStamped[m[K’ is not a member of ‘[01m[Kgeometry_msgs::msg[m[K’
+  507 | md_vel_is_stamped_) pub_cmd_st_ = create_publisher<geometry_msgs::msg::[01;31m[KTwistStamped[m[K>(cmd_vel_topic_, 10);
+      |                                                                        [01;31m[K^~~~~~~~~~~~[m[K
+
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:507:94:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KDockingNode::create_publisher<<expression error> >(std::string&, int)[m[K’
+  507 | mped_) pub_cmd_st_ = [01;31m[Kcreate_publisher<geometry_msgs::msg::TwistStamped>(cmd_vel_topic_, 10)[m[K;
+      |                      [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+                 from [01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:433[m[K:
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::[01;32m[Kcreate_publisher[m[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  197 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:507:94:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  507 | mped_) pub_cmd_st_ = [01;31m[Kcreate_publisher<geometry_msgs::msg::TwistStamped>(cmd_vel_topic_, 10)[m[K;
+      |                      [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:[m[K In member function ‘[01m[Kvoid DockingNode::[01;32m[Kpublish[m[K(const geometry_msgs::msg::Twist&)[m[K’:
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:762:27:[m[K [01;31m[Kerror: [m[K‘[01m[KTwistStamped[m[K’ is not a member of ‘[01m[Kgeometry_msgs::msg[m[K’
+  762 |       geometry_msgs::msg::[01;31m[KTwistStamped[m[K s; s.header.stamp=this->now(); s.header.frame_id="base_link"; s.twist=t; pub_cmd_st_->publish(s);
+      |                           [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:762:43:[m[K [01;31m[Kerror: [m[K‘[01m[Ks[m[K’ was not declared in this scope
+  762 |       geometry_msgs::msg::TwistStamped s; [01;31m[Ks[m[K.header.stamp=this->now(); s.header.frame_id="base_link"; s.twist=t; pub_cmd_st_->publish(s);
+      |                                           [01;31m[K^[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:762:113:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_cmd_st_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpub_cmd_[m[K’?
+  762 |  s.header.stamp=this->now(); s.header.frame_id="base_link"; s.twist=t; [01;31m[Kpub_cmd_st_[m[K->publish(s);
+      |                                                                        [01;31m[K^~~~~~~~~~~[m[K
+      |                                                                        [32m[Kpub_cmd_[m[K
+gmake[2]: *** [CMakeFiles/docking_node.dir/build.make:76: CMakeFiles/docking_node.dir/src/docking_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/docking_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

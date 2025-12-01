@@ -1,0 +1,5 @@
+[console_scripts]
+detector = jackal_waypoints.detector_node:main
+docking = jackal_waypoints.docking:main
+regulator = jackal_waypoints.regulator:main
+waypoint_nav = jackal_waypoints.waypoint_nav:main

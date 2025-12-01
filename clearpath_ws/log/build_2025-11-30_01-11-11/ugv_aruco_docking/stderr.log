@@ -1,0 +1,61 @@
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:[m[K In constructor ‘[01m[KPDController::[01;32m[KPDController[m[K(const Eigen::Vector3d&, const Eigen::Vector3d&)[m[K’:
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:5:23:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KPDController[m[K’ does not have any field named ‘[01m[Ktarget_[m[K’
+    5 |   : kp_(kp), kd_(kd), [01;31m[Ktarget_[m[K(Eigen::Vector3d::Zero()), previous_error_(Eigen::Vector3d::Zero()) {}
+      |                       [01;31m[K^~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:5:57:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KPDController[m[K’ does not have any field named ‘[01m[Kprevious_error_[m[K’
+    5 |   : kp_(kp), kd_(kd), target_(Eigen::Vector3d::Zero()), [01;31m[Kprevious_error_[m[K(Eigen::Vector3d::Zero()) {}
+      |                                                         [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:[m[K At global scope:
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:7:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid PDController::[01;32m[Kset_target[m[K(const Eigen::Vector3d&)[m[K’
+    7 | void [01;31m[KPDController[m[K::set_target(const Eigen::Vector3d& target) { target_ = target; }
+      |      [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:7:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid PDController::[01;32m[Kset_target[m[K(const Eigen::Vector3d&)[m[K’
+In file included from [01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:1[m[K:
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/include/ugv_aruco_docking/PD_controller.hpp:33:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass PDController[m[K’ defined here
+   33 | class [01;36m[KPDController[m[K {
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:[m[K In member function ‘[01m[KEigen::Vector3d PDController::[01;32m[Kupdate[m[K(const Eigen::Vector3d&, double)[m[K’:
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:10:27:[m[K [01;31m[Kerror: [m[K‘[01m[Ktarget_[m[K’ was not declared in this scope
+   10 |   Eigen::Vector3d error = [01;31m[Ktarget_[m[K - measurement;
+      |                           [01;31m[K^~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:11:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kprevious_error_[m[K’ was not declared in this scope
+   11 |   Eigen::Vector3d derivative = (error - [01;31m[Kprevious_error_[m[K) / dt;
+      |                                         [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:[m[K At global scope:
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:16:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid PDController::[01;32m[KsetKp[m[K(const Eigen::Vector3d&)[m[K’
+   16 | void [01;31m[KPDController[m[K::setKp(const Eigen::Vector3d& kp) { kp_ = kp; }
+      |      [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:16:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid PDController::[01;32m[KsetKp[m[K(const Eigen::Vector3d&)[m[K’
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/include/ugv_aruco_docking/PD_controller.hpp:33:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass PDController[m[K’ defined here
+   33 | class [01;36m[KPDController[m[K {
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:17:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid PDController::[01;32m[KsetKd[m[K(const Eigen::Vector3d&)[m[K’
+   17 | void [01;31m[KPDController[m[K::setKd(const Eigen::Vector3d& kd) { kd_ = kd; }
+      |      [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:17:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid PDController::[01;32m[KsetKd[m[K(const Eigen::Vector3d&)[m[K’
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/include/ugv_aruco_docking/PD_controller.hpp:33:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass PDController[m[K’ defined here
+   33 | class [01;36m[KPDController[m[K {
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:18:17:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[KEigen::Vector3d PDController::[01;32m[KgetKp[m[K() const[m[K’
+   18 | Eigen::Vector3d [01;31m[KPDController[m[K::getKp() const { return kp_; }
+      |                 [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:18:17:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[KEigen::Vector3d PDController::[01;32m[KgetKp[m[K() const[m[K’
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/include/ugv_aruco_docking/PD_controller.hpp:33:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass PDController[m[K’ defined here
+   33 | class [01;36m[KPDController[m[K {
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:19:17:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[KEigen::Vector3d PDController::[01;32m[KgetKd[m[K() const[m[K’
+   19 | Eigen::Vector3d [01;31m[KPDController[m[K::getKd() const { return kd_; }
+      |                 [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/PD_controller.cpp:19:17:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[KEigen::Vector3d PDController::[01;32m[KgetKd[m[K() const[m[K’
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/include/ugv_aruco_docking/PD_controller.hpp:33:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass PDController[m[K’ defined here
+   33 | class [01;36m[KPDController[m[K {
+      |       [01;36m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/docking_node.dir/build.make:90: CMakeFiles/docking_node.dir/src/PD_controller.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:[m[K In constructor ‘[01m[KDockingNode::[01;32m[KDockingNode[m[K()[m[K’:
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:108:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass PDController[m[K’ has no member named ‘[01m[Kset_target[m[K’
+  108 |     pd_->[01;31m[Kset_target[m[K(Eigen::Vector3d(0.0, 0.0, 0.0));
+      |          [01;31m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/docking_node.dir/build.make:76: CMakeFiles/docking_node.dir/src/docking_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/docking_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

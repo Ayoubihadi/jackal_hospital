@@ -1,0 +1,40 @@
+[0.710s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_customization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_customization -- -j12 -l12
+[1.379s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_customization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_customization -- -j12 -l12
+[1.380s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_customization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_customization
+[1.498s] -- Install configuration: ""
+[1.498s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/lib/clearpath_customization/generate_bringup
+[1.499s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/lib/clearpath_customization/generate_description
+[1.499s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup
+[1.499s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/config
+[1.506s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/config/device.yaml
+[1.507s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/LICENSE
+[1.507s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/CMakeLists.txt
+[1.507s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/package.xml
+[1.507s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/launch
+[1.507s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/launch/device.launch.py
+[1.507s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/launch/project_bringup.launch.py
+[1.507s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description
+[1.508s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/meshes
+[1.508s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/meshes/donut.stl
+[1.508s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/urdf
+[1.509s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/urdf/donut.urdf.xacro
+[1.509s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/urdf/project_description.urdf.xacro
+[1.509s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/LICENSE
+[1.509s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/CMakeLists.txt
+[1.509s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/package.xml
+[1.509s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/ament_index/resource_index/package_run_dependencies/clearpath_customization
+[1.509s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/ament_index/resource_index/parent_prefix_path/clearpath_customization
+[1.509s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/environment/ament_prefix_path.sh
+[1.509s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/environment/ament_prefix_path.dsv
+[1.509s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/environment/path.sh
+[1.510s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/environment/path.dsv
+[1.510s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/local_setup.bash
+[1.510s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/local_setup.sh
+[1.510s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/local_setup.zsh
+[1.510s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/local_setup.dsv
+[1.511s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/package.dsv
+[1.523s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/ament_index/resource_index/packages/clearpath_customization
+[1.524s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/cmake/clearpath_customizationConfig.cmake
+[1.524s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/cmake/clearpath_customizationConfig-version.cmake
+[1.524s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_customization/share/clearpath_customization/package.xml
+[1.692s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_customization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_customization

@@ -1,0 +1,656 @@
+[0.466s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs -- -j12 -l12
+[0.879s] [  0%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[0.879s] [  0%] Built target ament_cmake_python_copy_clearpath_motor_msgs
+[0.879s] running egg_info
+[0.879s] creating clearpath_motor_msgs.egg-info
+[0.879s] writing clearpath_motor_msgs.egg-info/PKG-INFO
+[0.879s] writing dependency_links to clearpath_motor_msgs.egg-info/dependency_links.txt
+[0.879s] writing top-level names to clearpath_motor_msgs.egg-info/top_level.txt
+[0.879s] writing manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+[0.879s] reading manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+[0.880s] writing manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+[0.880s] [  0%] Built target ament_cmake_python_build_clearpath_motor_msgs_egg
+[1.403s] [  0%] Built target clearpath_motor_msgs__rosidl_generator_type_description
+[1.417s] [  0%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.425s] [  0%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.366s] [  0%] Built target clearpath_motor_msgs__cpp
+[3.517s] [  2%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support.c.o[0m
+[3.517s] [  2%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/action/detail/lynx_calibrate__description.c.o[0m
+[3.517s] [  2%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/action/detail/lynx_calibrate__functions.c.o[0m
+[3.517s] [  2%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/action/detail/lynx_update__functions.c.o[0m
+[3.517s] [  3%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_debug__description.c.o[0m
+[3.518s] [  4%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/action/detail/lynx_update__type_support.c.o[0m
+[3.518s] [  5%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/action/detail/lynx_update__description.c.o[0m
+[3.518s] [  5%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_feedback__description.c.o[0m
+[3.518s] [  6%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_debug__type_support.c.o[0m
+[3.525s] [  6%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_debug__functions.c.o[0m
+[3.525s] [  8%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support.c.o[0m
+[3.525s] [  8%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_feedback__functions.c.o[0m
+[3.577s] [  8%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_motor_protection__description.c.o[0m
+[3.578s] [  9%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_motor_protection__functions.c.o[0m
+[3.584s] [ 10%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_multi_debug__description.c.o[0m
+[3.590s] [ 10%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support.c.o[0m
+[3.590s] [ 11%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_multi_debug__functions.c.o[0m
+[3.597s] [ 11%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support.c.o[0m
+[3.613s] [ 12%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__description.c.o[0m
+[3.630s] [ 13%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__functions.c.o[0m
+[3.638s] [ 13%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support.c.o[0m
+[3.642s] [ 14%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_multi_status__description.c.o[0m
+[3.656s] [ 15%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support.c.o[0m
+[3.657s] [ 15%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_multi_status__functions.c.o[0m
+[3.657s] [ 16%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_status__description.c.o[0m
+[3.677s] [ 16%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_system_protection__description.c.o[0m
+[3.681s] [ 16%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_status__functions.c.o[0m
+[3.683s] [ 17%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_system_protection__functions.c.o[0m
+[3.683s] [ 18%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_status__type_support.c.o[0m
+[3.690s] [ 19%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support.c.o[0m
+[3.699s] [ 19%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_feedback__description.c.o[0m
+[3.711s] [ 20%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_feedback__functions.c.o[0m
+[3.711s] [ 20%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_feedback__type_support.c.o[0m
+[3.722s] [ 21%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_status__description.c.o[0m
+[3.730s] [ 22%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_status__functions.c.o[0m
+[3.743s] [ 22%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_status__type_support.c.o[0m
+[3.749s] [ 23%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_multi_feedback__description.c.o[0m
+[3.752s] [ 24%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_multi_feedback__functions.c.o[0m
+[3.754s] [ 24%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support.c.o[0m
+[3.764s] [ 25%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_multi_status__description.c.o[0m
+[3.767s] [ 25%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_multi_status__functions.c.o[0m
+[3.781s] [ 26%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_c.dir/rosidl_generator_c/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support.c.o[0m
+[3.816s] [ 27%] [32m[1mLinking C shared library libclearpath_motor_msgs__rosidl_generator_c.so[0m
+[3.851s] [ 27%] Built target clearpath_motor_msgs__rosidl_generator_c
+[3.860s] [ 29%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.860s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.861s] [ 29%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.861s] [ 29%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.864s] [ 30%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.864s] [ 31%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.863s] [ 32%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/lynx_debug__type_support.cpp.o[0m
+[5.863s] [ 32%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/lynx_multi_debug__type_support.cpp.o[0m
+[5.864s] [ 32%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/action/lynx_calibrate__type_support.cpp.o[0m
+[5.866s] [ 33%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/lynx_motor_protection__type_support.cpp.o[0m
+[5.866s] [ 33%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/lynx_feedback__type_support.cpp.o[0m
+[5.866s] [ 34%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/action/lynx_update__type_support.cpp.o[0m
+[5.875s] [ 35%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/lynx_multi_feedback__type_support.cpp.o[0m
+[6.149s] [ 36%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/action/lynx_calibrate__type_support.cpp.o[0m
+[6.324s] [ 36%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/action/lynx_update__type_support.cpp.o[0m
+[6.454s] [ 37%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/lynx_debug__type_support.cpp.o[0m
+[6.503s] [ 38%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/lynx_multi_status__type_support.cpp.o[0m
+[6.540s] [ 38%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/lynx_status__type_support.cpp.o[0m
+[6.582s] [ 38%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/lynx_feedback__type_support.cpp.o[0m
+[6.612s] [ 39%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/lynx_system_protection__type_support.cpp.o[0m
+[6.727s] [ 40%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/lynx_motor_protection__type_support.cpp.o[0m
+[6.851s] [ 41%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/lynx_multi_debug__type_support.cpp.o[0m
+[6.919s] [ 41%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/lynx_multi_feedback__type_support.cpp.o[0m
+[6.956s] [ 42%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/lynx_multi_status__type_support.cpp.o[0m
+[7.012s] [ 42%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/puma_feedback__type_support.cpp.o[0m
+[7.043s] [ 42%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support.cpp.o[0m
+[7.054s] [ 43%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/action/detail/lynx_update__type_support.cpp.o[0m
+[7.089s] [ 43%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/lynx_status__type_support.cpp.o[0m
+[7.111s] [ 44%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support.c.o[0m
+[7.146s] [ 45%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/lynx_system_protection__type_support.cpp.o[0m
+[7.220s] [ 46%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/lynx_debug__type_support.cpp.o[0m
+[7.247s] [ 46%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/action/detail/lynx_update__type_support.c.o[0m
+[7.271s] [ 47%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/puma_feedback__type_support.cpp.o[0m
+[7.342s] [ 48%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/lynx_debug__type_support.c.o[0m
+[7.394s] [ 48%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/puma_status__type_support.cpp.o[0m
+[7.403s] [ 48%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support.cpp.o[0m
+[7.461s] [ 49%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/puma_multi_feedback__type_support.cpp.o[0m
+[7.464s] [ 49%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support.c.o[0m
+[7.514s] [ 50%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/puma_status__type_support.cpp.o[0m
+[7.574s] [ 51%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support.c.o[0m
+[7.593s] [ 51%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/clearpath_motor_msgs/msg/puma_multi_status__type_support.cpp.o[0m
+[7.657s] [ 52%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/puma_multi_feedback__type_support.cpp.o[0m
+[7.706s] [ 53%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support.c.o[0m
+[7.715s] [ 54%] [32m[1mLinking CXX shared library libclearpath_motor_msgs__rosidl_typesupport_c.so[0m
+[7.842s] [ 54%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support.c.o[0m
+[7.853s] [ 54%] Built target clearpath_motor_msgs__rosidl_typesupport_c
+[7.887s] [ 54%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/clearpath_motor_msgs/msg/puma_multi_status__type_support.cpp.o[0m
+[7.952s] [ 55%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support.c.o[0m
+[7.955s] [ 56%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support.cpp.o[0m
+[7.963s] [ 56%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/lynx_status__type_support.c.o[0m
+[8.010s] [ 57%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support.c.o[0m
+[8.019s] [ 58%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/puma_feedback__type_support.c.o[0m
+[8.096s] [ 58%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support.cpp.o[0m
+[8.099s] [ 59%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support.cpp.o[0m
+[8.135s] [ 60%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support.cpp.o[0m
+[8.146s] [ 60%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/puma_status__type_support.c.o[0m
+[8.262s] [ 61%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support.c.o[0m
+[8.265s] [ 61%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support.c.o[0m
+[8.289s] [ 61%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/lynx_status__type_support.cpp.o[0m
+[8.338s] [ 62%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support_c.cpp.o[0m
+[8.364s] [ 63%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support.cpp.o[0m
+[8.373s] [ 64%] [32m[1mLinking C shared library libclearpath_motor_msgs__rosidl_typesupport_introspection_c.so[0m
+[8.473s] [ 65%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/action/detail/dds_fastrtps/lynx_calibrate__type_support.cpp.o[0m
+[8.482s] [ 65%] Built target clearpath_motor_msgs__rosidl_typesupport_introspection_c
+[8.508s] [ 66%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/action/detail/lynx_update__type_support_c.cpp.o[0m
+[8.531s] [ 67%] [32m[1mLinking CXX shared library libclearpath_motor_msgs__rosidl_typesupport_cpp.so[0m
+[8.708s] [ 67%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/puma_feedback__type_support.cpp.o[0m
+[8.815s] [ 67%] Built target clearpath_motor_msgs__rosidl_typesupport_cpp
+[8.846s] [ 67%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/lynx_debug__type_support_c.cpp.o[0m
+[8.897s] [ 68%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/puma_status__type_support.cpp.o[0m
+[8.897s] [ 69%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support_c.cpp.o[0m
+[8.938s] [ 69%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/action/detail/dds_fastrtps/lynx_update__type_support.cpp.o[0m
+[9.065s] [ 69%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support_c.cpp.o[0m
+[9.130s] [ 70%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support_c.cpp.o[0m
+[9.159s] [ 71%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support_c.cpp.o[0m
+[9.216s] [ 72%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/lynx_debug__type_support.cpp.o[0m
+[9.497s] [ 73%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/lynx_feedback__type_support.cpp.o[0m
+[9.884s] [ 74%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support.cpp.o[0m
+[10.113s] [ 74%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support_c.cpp.o[0m
+[10.213s] [ 74%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/lynx_motor_protection__type_support.cpp.o[0m
+[10.363s] [ 74%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support.cpp.o[0m
+[10.525s] [ 75%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/lynx_status__type_support_c.cpp.o[0m
+[10.551s] [ 76%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/lynx_multi_debug__type_support.cpp.o[0m
+[10.587s] [ 77%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support_c.cpp.o[0m
+[10.691s] [ 77%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/puma_feedback__type_support_c.cpp.o[0m
+[10.943s] [ 77%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/lynx_multi_feedback__type_support.cpp.o[0m
+[11.023s] [ 78%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/puma_status__type_support_c.cpp.o[0m
+[11.218s] [ 79%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/lynx_multi_status__type_support.cpp.o[0m
+[11.489s] [ 80%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/lynx_status__type_support.cpp.o[0m
+[11.575s] [ 80%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/lynx_system_protection__type_support.cpp.o[0m
+[11.578s] [ 81%] [32m[1mLinking CXX shared library libclearpath_motor_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[11.656s] [ 82%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/puma_feedback__type_support.cpp.o[0m
+[11.686s] [ 83%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/puma_status__type_support.cpp.o[0m
+[11.897s] [ 83%] Built target clearpath_motor_msgs__rosidl_typesupport_introspection_cpp
+[11.922s] [ 83%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/puma_multi_feedback__type_support.cpp.o[0m
+[11.994s] [ 84%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/clearpath_motor_msgs/msg/detail/dds_fastrtps/puma_multi_status__type_support.cpp.o[0m
+[12.248s] [ 84%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support_c.cpp.o[0m
+[12.324s] [ 85%] [32mBuilding CXX object CMakeFiles/clearpath_motor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support_c.cpp.o[0m
+[13.582s] [ 85%] [32m[1mLinking CXX shared library libclearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[13.723s] [ 86%] [32m[1mLinking CXX shared library libclearpath_motor_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[13.850s] [ 86%] Built target clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp
+[13.864s] [ 86%] Built target clearpath_motor_msgs__rosidl_typesupport_fastrtps_c
+[13.894s] [ 86%] Built target clearpath_motor_msgs
+[13.925s] [ 87%] [34m[1mGenerating Python code for ROS interfaces[0m
+[17.458s] [ 87%] Built target clearpath_motor_msgs__py
+[17.479s] [ 88%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_debug_s.c.o[0m
+[17.479s] [ 88%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/action/_lynx_update_s.c.o[0m
+[17.480s] [ 88%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/action/_lynx_calibrate_s.c.o[0m
+[17.481s] [ 90%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_multi_status_s.c.o[0m
+[17.481s] [ 90%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_multi_debug_s.c.o[0m
+[17.481s] [ 91%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_status_s.c.o[0m
+[17.481s] [ 91%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_multi_feedback_s.c.o[0m
+[17.481s] [ 91%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_motor_protection_s.c.o[0m
+[17.481s] [ 91%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_feedback_s.c.o[0m
+[17.481s] [ 92%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_status_s.c.o[0m
+[17.482s] [ 93%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_feedback_s.c.o[0m
+[17.484s] [ 94%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_system_protection_s.c.o[0m
+[17.677s] [ 94%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_multi_feedback_s.c.o[0m
+[17.680s] [ 95%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs__rosidl_generator_py.dir/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_multi_status_s.c.o[0m
+[17.800s] [ 96%] [32m[1mLinking C shared library libclearpath_motor_msgs__rosidl_generator_py.so[0m
+[17.841s] [ 96%] Built target clearpath_motor_msgs__rosidl_generator_py
+[17.858s] [ 98%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[17.858s] [ 98%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[17.858s] [ 98%] [32mBuilding C object CMakeFiles/clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[18.037s] [100%] [32m[1mLinking C shared module rosidl_generator_py/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_c.so[0m
+[18.037s] [100%] [32m[1mLinking C shared module rosidl_generator_py/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[18.039s] [100%] [32m[1mLinking C shared module rosidl_generator_py/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[18.065s] [100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_c
+[18.065s] [100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_introspection_c
+[18.066s] [100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c
+[18.077s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs -- -j12 -l12
+[18.078s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs
+[18.085s] -- Install configuration: ""
+[18.085s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/ament_index/resource_index/rosidl_interfaces/clearpath_motor_msgs
+[18.085s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxCalibrate.json
+[18.085s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxUpdate.json
+[18.085s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxDebug.json
+[18.085s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxFeedback.json
+[18.085s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMotorProtection.json
+[18.086s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiDebug.json
+[18.086s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiFeedback.json
+[18.086s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiStatus.json
+[18.086s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxStatus.json
+[18.086s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxSystemProtection.json
+[18.086s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaFeedback.json
+[18.086s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaStatus.json
+[18.086s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiFeedback.json
+[18.086s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiStatus.json
+[18.087s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs
+[18.087s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg
+[18.087s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_system_protection.h
+[18.087s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_status.h
+[18.087s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_debug.h
+[18.087s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_feedback.h
+[18.087s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_motor_protection.h
+[18.087s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_feedback.h
+[18.088s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_multi_feedback.h
+[18.088s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_debug.h
+[18.088s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_multi_status.h
+[18.088s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/rosidl_generator_c__visibility_control.h
+[18.088s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_status.h
+[18.088s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail
+[18.088s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support.h
+[18.088s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__functions.c
+[18.088s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__struct.h
+[18.088s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support.c
+[18.089s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__functions.h
+[18.089s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__struct.h
+[18.089s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__description.c
+[18.089s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__functions.c
+[18.089s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support.c
+[18.089s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__struct.h
+[18.089s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__functions.c
+[18.089s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support.h
+[18.089s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__functions.h
+[18.089s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__functions.c
+[18.090s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__type_support.h
+[18.090s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__functions.c
+[18.090s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support.c
+[18.090s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__functions.c
+[18.090s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__description.c
+[18.090s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__description.c
+[18.090s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__description.c
+[18.090s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__struct.h
+[18.090s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__description.c
+[18.090s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__type_support.c
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__functions.c
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__type_support.h
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__functions.h
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__struct.h
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support.h
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__struct.h
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__struct.h
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__functions.h
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__functions.c
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__description.c
+[18.091s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__type_support.h
+[18.092s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__description.c
+[18.092s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__functions.c
+[18.092s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__functions.h
+[18.092s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support.c
+[18.092s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__functions.h
+[18.092s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__struct.h
+[18.092s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support.h
+[18.092s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support.h
+[18.092s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support.c
+[18.092s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__functions.h
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__description.c
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__functions.c
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__type_support.c
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support.h
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__functions.h
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__type_support.c
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__description.c
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__functions.h
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support.c
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support.c
+[18.093s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__struct.h
+[18.094s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__functions.h
+[18.094s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__description.c
+[18.094s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__functions.h
+[18.094s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__functions.h
+[18.094s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__functions.c
+[18.094s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support.h
+[18.094s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__description.c
+[18.094s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__struct.h
+[18.094s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__type_support.c
+[18.094s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__functions.c
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__description.c
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__type_support.h
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support.h
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__struct.h
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__struct.h
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support.c
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_feedback.h
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_status.h
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/lynx_update.h
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/lynx_calibrate.h
+[18.095s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support.c
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__functions.c
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__struct.h
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support.h
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__struct.h
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__description.c
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__description.c
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__type_support.h
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__functions.h
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__functions.c
+[18.096s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__type_support.c
+[18.097s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__functions.h
+[18.097s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/library_path.sh
+[18.097s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/library_path.dsv
+[18.097s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_generator_c.so
+[18.097s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_generator_c.so" to ""
+[18.097s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs
+[18.097s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg
+[18.097s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[18.097s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail
+[18.097s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__rosidl_typesupport_fastrtps_c.h
+[18.097s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__rosidl_typesupport_fastrtps_c.h
+[18.098s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action
+[18.099s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail
+[18.099s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__rosidl_typesupport_fastrtps_c.h
+[18.099s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__rosidl_typesupport_fastrtps_c.h
+[18.099s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_fastrtps_c.so
+[18.099s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[18.099s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs
+[18.099s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg
+[18.099s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_status.hpp
+[18.099s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_debug.hpp
+[18.099s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_feedback.hpp
+[18.100s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_status.hpp
+[18.100s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_multi_status.hpp
+[18.100s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_feedback.hpp
+[18.100s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_status.hpp
+[18.100s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_multi_feedback.hpp
+[18.100s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[18.100s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_motor_protection.hpp
+[18.100s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_debug.hpp
+[18.100s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_feedback.hpp
+[18.100s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_system_protection.hpp
+[18.100s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail
+[18.101s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__traits.hpp
+[18.101s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__struct.hpp
+[18.101s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__builder.hpp
+[18.101s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__traits.hpp
+[18.101s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__struct.hpp
+[18.101s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__traits.hpp
+[18.101s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support.hpp
+[18.101s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__struct.hpp
+[18.101s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__traits.hpp
+[18.101s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__struct.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__builder.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__type_support.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__struct.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__builder.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__type_support.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support.hpp
+[18.102s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__builder.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__struct.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__type_support.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__traits.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__traits.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__traits.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__traits.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__struct.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__builder.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__traits.hpp
+[18.103s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support.hpp
+[18.104s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__traits.hpp
+[18.104s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__builder.hpp
+[18.104s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__builder.hpp
+[18.104s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__builder.hpp
+[18.104s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__struct.hpp
+[18.104s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__struct.hpp
+[18.104s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__builder.hpp
+[18.104s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__struct.hpp
+[18.104s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__traits.hpp
+[18.104s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__traits.hpp
+[18.105s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__type_support.hpp
+[18.105s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__builder.hpp
+[18.105s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__struct.hpp
+[18.105s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__struct.hpp
+[18.105s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__builder.hpp
+[18.105s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__builder.hpp
+[18.105s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action
+[18.105s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/lynx_update.hpp
+[18.105s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/lynx_calibrate.hpp
+[18.105s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail
+[18.105s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__builder.hpp
+[18.106s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__traits.hpp
+[18.106s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__traits.hpp
+[18.106s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support.hpp
+[18.106s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__builder.hpp
+[18.106s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__struct.hpp
+[18.106s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__struct.hpp
+[18.106s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__type_support.hpp
+[18.106s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs
+[18.106s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg
+[18.106s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[18.106s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__rosidl_typesupport_fastrtps_cpp.hpp
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__rosidl_typesupport_fastrtps_cpp.hpp
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__rosidl_typesupport_fastrtps_cpp.hpp
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__rosidl_typesupport_fastrtps_cpp.hpp
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__rosidl_typesupport_fastrtps_cpp.hpp
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__rosidl_typesupport_fastrtps_cpp.hpp
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__rosidl_typesupport_fastrtps_cpp.hpp
+[18.107s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__rosidl_typesupport_fastrtps_cpp.hpp
+[18.108s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[18.108s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/dds_fastrtps
+[18.108s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action
+[18.108s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail
+[18.108s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__rosidl_typesupport_fastrtps_cpp.hpp
+[18.108s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/dds_fastrtps
+[18.108s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__rosidl_typesupport_fastrtps_cpp.hpp
+[18.108s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.so
+[18.108s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[18.108s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs
+[18.109s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg
+[18.109s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[18.109s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail
+[18.109s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support.c
+[18.109s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support.c
+[18.109s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__rosidl_typesupport_introspection_c.h
+[18.109s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support.c
+[18.109s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__rosidl_typesupport_introspection_c.h
+[18.109s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__rosidl_typesupport_introspection_c.h
+[18.109s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__type_support.c
+[18.109s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__rosidl_typesupport_introspection_c.h
+[18.109s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__rosidl_typesupport_introspection_c.h
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__rosidl_typesupport_introspection_c.h
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support.c
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__rosidl_typesupport_introspection_c.h
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support.c
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__rosidl_typesupport_introspection_c.h
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__type_support.c
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__type_support.c
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support.c
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support.c
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__type_support.c
+[18.110s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__rosidl_typesupport_introspection_c.h
+[18.111s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__rosidl_typesupport_introspection_c.h
+[18.111s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__rosidl_typesupport_introspection_c.h
+[18.111s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support.c
+[18.111s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__rosidl_typesupport_introspection_c.h
+[18.111s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action
+[18.111s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail
+[18.111s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support.c
+[18.111s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__rosidl_typesupport_introspection_c.h
+[18.111s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__rosidl_typesupport_introspection_c.h
+[18.111s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__type_support.c
+[18.111s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_introspection_c.so
+[18.112s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_introspection_c.so" to ""
+[18.112s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_c.so
+[18.112s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_c.so" to ""
+[18.112s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs
+[18.112s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg
+[18.112s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail
+[18.112s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__rosidl_typesupport_introspection_cpp.hpp
+[18.112s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__type_support.cpp
+[18.112s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__rosidl_typesupport_introspection_cpp.hpp
+[18.112s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__rosidl_typesupport_introspection_cpp.hpp
+[18.112s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support.cpp
+[18.112s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support.cpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__rosidl_typesupport_introspection_cpp.hpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support.cpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__type_support.cpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support.cpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__type_support.cpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support.cpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__rosidl_typesupport_introspection_cpp.hpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__rosidl_typesupport_introspection_cpp.hpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__rosidl_typesupport_introspection_cpp.hpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__rosidl_typesupport_introspection_cpp.hpp
+[18.113s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__rosidl_typesupport_introspection_cpp.hpp
+[18.114s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support.cpp
+[18.114s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__rosidl_typesupport_introspection_cpp.hpp
+[18.114s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support.cpp
+[18.114s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__rosidl_typesupport_introspection_cpp.hpp
+[18.114s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__type_support.cpp
+[18.114s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__rosidl_typesupport_introspection_cpp.hpp
+[18.114s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support.cpp
+[18.114s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action
+[18.114s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail
+[18.114s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__rosidl_typesupport_introspection_cpp.hpp
+[18.115s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support.cpp
+[18.115s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__type_support.cpp
+[18.115s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__rosidl_typesupport_introspection_cpp.hpp
+[18.115s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_introspection_cpp.so
+[18.115s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[18.115s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_cpp.so
+[18.115s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_cpp.so" to ""
+[18.115s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/pythonpath.sh
+[18.115s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/pythonpath.dsv
+[18.115s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs-2.7.0-py3.12.egg-info
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs-2.7.0-py3.12.egg-info/PKG-INFO
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs-2.7.0-py3.12.egg-info/top_level.txt
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs-2.7.0-py3.12.egg-info/SOURCES.txt
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs-2.7.0-py3.12.egg-info/dependency_links.txt
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c.so
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_c.so
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_c.c
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_feedback_s.c
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_feedback_s.c
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_motor_protection.py
+[18.116s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_system_protection_s.c
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_multi_status.py
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_debug.py
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_status.py
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_status_s.c
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_debug_s.c
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_feedback.py
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_feedback.py
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_status.py
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_debug_s.c
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_multi_feedback.py
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_multi_status_s.c
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_status.py
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_status_s.c
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/__init__.py
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_motor_protection_s.c
+[18.117s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_debug.py
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_multi_feedback_s.c
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_feedback.py
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_feedback_s.c
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_system_protection.py
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_status_s.c
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/__init__.py
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/_lynx_update.py
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/_lynx_calibrate.py
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/__init__.py
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/_lynx_calibrate_s.c
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/_lynx_update_s.c
+[18.118s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_introspection_c.so
+[18.185s] Listing '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs'...
+[18.185s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/__init__.py'...
+[18.185s] Listing '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action'...
+[18.185s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/__init__.py'...
+[18.185s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/_lynx_calibrate.py'...
+[18.185s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/_lynx_update.py'...
+[18.185s] Listing '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg'...
+[18.185s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/__init__.py'...
+[18.185s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_debug.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_feedback.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_motor_protection.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_debug.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_feedback.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_status.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_status.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_system_protection.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_feedback.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_multi_feedback.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_multi_status.py'...
+[18.186s] Compiling '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_status.py'...
+[18.190s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c.so
+[18.190s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[18.191s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_introspection_c.so
+[18.191s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[18.191s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_c.so
+[18.191s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_c.so" to ""
+[18.191s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_generator_py.so
+[18.192s] -- Set non-toolchain portion of runtime path of "/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_generator_py.so" to ""
+[18.192s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxCalibrate.idl
+[18.192s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxUpdate.idl
+[18.192s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxDebug.idl
+[18.192s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxFeedback.idl
+[18.192s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMotorProtection.idl
+[18.192s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiDebug.idl
+[18.192s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiFeedback.idl
+[18.192s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiStatus.idl
+[18.192s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxStatus.idl
+[18.193s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxSystemProtection.idl
+[18.193s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaFeedback.idl
+[18.193s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaStatus.idl
+[18.193s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiFeedback.idl
+[18.193s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiStatus.idl
+[18.193s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxCalibrate.action
+[18.193s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxUpdate.action
+[18.193s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxDebug.msg
+[18.193s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxFeedback.msg
+[18.193s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMotorProtection.msg
+[18.194s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiDebug.msg
+[18.194s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiFeedback.msg
+[18.194s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiStatus.msg
+[18.194s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxStatus.msg
+[18.194s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxSystemProtection.msg
+[18.194s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaFeedback.msg
+[18.194s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaStatus.msg
+[18.194s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiFeedback.msg
+[18.194s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiStatus.msg
+[18.194s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/ament_index/resource_index/package_run_dependencies/clearpath_motor_msgs
+[18.195s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/ament_index/resource_index/parent_prefix_path/clearpath_motor_msgs
+[18.195s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/ament_prefix_path.sh
+[18.195s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/ament_prefix_path.dsv
+[18.195s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/path.sh
+[18.195s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/path.dsv
+[18.195s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/local_setup.bash
+[18.195s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/local_setup.sh
+[18.195s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/local_setup.zsh
+[18.195s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/local_setup.dsv
+[18.195s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/package.dsv
+[18.196s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/ament_index/resource_index/packages/clearpath_motor_msgs
+[18.196s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_generator_cExport.cmake
+[18.196s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_generator_cExport-noconfig.cmake
+[18.196s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[18.196s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[18.196s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_generator_cppExport.cmake
+[18.196s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[18.196s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[18.197s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_introspection_cExport.cmake
+[18.197s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[18.197s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_cExport.cmake
+[18.197s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[18.197s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[18.197s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[18.197s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_cppExport.cmake
+[18.197s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[18.197s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_generator_pyExport.cmake
+[18.198s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_generator_pyExport-noconfig.cmake
+[18.198s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/rosidl_cmake-extras.cmake
+[18.198s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[18.198s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[18.198s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[18.198s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[18.198s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[18.198s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[18.198s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgsConfig.cmake
+[18.198s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgsConfig-version.cmake
+[18.199s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/package.xml
+[18.201s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs

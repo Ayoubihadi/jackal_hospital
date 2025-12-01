@@ -1,0 +1,45 @@
+[0.263s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_mounts_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_mounts_description -- -j12 -l12
+[0.889s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_mounts_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_mounts_description -- -j12 -l12
+[0.889s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_mounts_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_mounts_description
+[0.932s] -- Install configuration: ""
+[0.933s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes
+[0.933s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs
+[0.933s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_60.stl
+[0.933s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_horizontal.stl
+[0.933s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_vertical.stl
+[0.933s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_20.stl
+[0.934s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_40.stl
+[0.934s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_80.stl
+[0.934s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/riser_8x7.stl
+[0.934s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_horizontal_large.stl
+[0.934s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/riser_1x7.stl
+[0.934s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/sick_inverted.dae
+[0.934s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/fath_pivot_mount_base.dae
+[0.934s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/disk.stl
+[0.935s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/sick_upright.stl
+[0.935s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/fath_pivot_mount.dae
+[0.935s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf
+[0.935s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/pacs
+[0.935s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/pacs/riser_leg.urdf.xacro
+[0.935s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/pacs/riser.urdf.xacro
+[0.936s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/pacs/bracket.urdf.xacro
+[0.936s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/post.urdf.xacro
+[0.936s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/disk.urdf.xacro
+[0.936s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/sick.urdf.xacro
+[0.936s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/fath_pivot.urdf.xacro
+[0.937s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/ament_index/resource_index/package_run_dependencies/clearpath_mounts_description
+[0.937s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/ament_index/resource_index/parent_prefix_path/clearpath_mounts_description
+[0.937s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/ament_prefix_path.sh
+[0.938s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/ament_prefix_path.dsv
+[0.938s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/path.sh
+[0.938s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/path.dsv
+[0.938s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.bash
+[0.938s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.sh
+[0.939s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.zsh
+[0.939s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.dsv
+[0.939s] -- Installing: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/package.dsv
+[0.939s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/ament_index/resource_index/packages/clearpath_mounts_description
+[0.939s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/cmake/clearpath_mounts_descriptionConfig.cmake
+[0.939s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/cmake/clearpath_mounts_descriptionConfig-version.cmake
+[0.939s] -- Up-to-date: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/package.xml
+[1.065s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_mounts_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_mounts_description

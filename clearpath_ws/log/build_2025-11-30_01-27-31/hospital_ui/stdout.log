@@ -1,0 +1,32 @@
+running egg_info
+creating ../../build/hospital_ui/hospital_ui.egg-info
+writing ../../build/hospital_ui/hospital_ui.egg-info/PKG-INFO
+writing dependency_links to ../../build/hospital_ui/hospital_ui.egg-info/dependency_links.txt
+writing entry points to ../../build/hospital_ui/hospital_ui.egg-info/entry_points.txt
+writing requirements to ../../build/hospital_ui/hospital_ui.egg-info/requires.txt
+writing top-level names to ../../build/hospital_ui/hospital_ui.egg-info/top_level.txt
+writing manifest file '../../build/hospital_ui/hospital_ui.egg-info/SOURCES.txt'
+reading manifest file '../../build/hospital_ui/hospital_ui.egg-info/SOURCES.txt'
+writing manifest file '../../build/hospital_ui/hospital_ui.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/hayoubi23/clearpath_ws/build/hospital_ui/build
+creating /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib
+creating /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib/hospital_ui
+copying hospital_ui/gui.py -> /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib/hospital_ui
+copying hospital_ui/__init__.py -> /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib/hospital_ui
+running install
+running install_lib
+creating /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui
+copying /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib/hospital_ui/gui.py -> /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui
+copying /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib/hospital_ui/__init__.py -> /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui
+byte-compiling /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui/gui.py to gui.cpython-312.pyc
+byte-compiling /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/hayoubi23/clearpath_ws/install/hospital_ui/share/hospital_ui/images
+copying images/hospital_bg.png -> /home/hayoubi23/clearpath_ws/install/hospital_ui/share/hospital_ui/images
+running install_egg_info
+Copying ../../build/hospital_ui/hospital_ui.egg-info to /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui-0.0.1-py3.12.egg-info
+running install_scripts
+Installing hospital_gui script to /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/hospital_ui
+writing list of installed files to '/home/hayoubi23/clearpath_ws/build/hospital_ui/install.log'

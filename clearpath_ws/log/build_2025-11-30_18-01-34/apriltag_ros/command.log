@@ -1,0 +1,1 @@
+Invoking command in '/home/hayoubi23/clearpath_ws/build/apriltag_ros': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hayoubi23/clearpath_ws/src/apriltag_ros/apriltag_ros -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/hayoubi23/clearpath_ws/install/apriltag_ros

@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-870e5483a2dde83bad5b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "clearpath_motor_msgs__py",
+					"jsonFile" : "directory-clearpath_motor_msgs__py-e61c35e5e2e30e74445c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs/clearpath_motor_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "clearpath_motor_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_clearpath_motor_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_clearpath_motor_msgs_egg-48ac5db9c9c70b823c91.json",
+					"name" : "ament_cmake_python_build_clearpath_motor_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_clearpath_motor_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_clearpath_motor_msgs-022260a9130ac65ec038.json",
+					"name" : "ament_cmake_python_copy_clearpath_motor_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs-423115a4133cbc3b9f48.json",
+					"name" : "clearpath_motor_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs__cpp-766e7726f97a742af120.json",
+					"name" : "clearpath_motor_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "clearpath_motor_msgs__py::@7f01163c7b5c49d5f26d",
+					"jsonFile" : "target-clearpath_motor_msgs__py-15b3bc8d8b2ec3a5d57e.json",
+					"name" : "clearpath_motor_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs__rosidl_generator_c-a588c033866acbc00ae7.json",
+					"name" : "clearpath_motor_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs__rosidl_generator_py-e0b18da420d31e3d23d7.json",
+					"name" : "clearpath_motor_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs__rosidl_generator_type_description-97f83843c3807a8ac439.json",
+					"name" : "clearpath_motor_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs__rosidl_typesupport_c-b336241f836627cccf02.json",
+					"name" : "clearpath_motor_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs__rosidl_typesupport_cpp-84166a4754a05f76feba.json",
+					"name" : "clearpath_motor_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs__rosidl_typesupport_fastrtps_c-bb7a156a9e83fdab6065.json",
+					"name" : "clearpath_motor_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp-cd82e45cea6e59372a5c.json",
+					"name" : "clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs__rosidl_typesupport_introspection_c-558c0072021a0eafa2a8.json",
+					"name" : "clearpath_motor_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs__rosidl_typesupport_introspection_cpp-340581cc69b2bd7993c1.json",
+					"name" : "clearpath_motor_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs_s__rosidl_typesupport_c-a2d086705ac5615a4393.json",
+					"name" : "clearpath_motor_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c-14569a5d3303781cb6a3.json",
+					"name" : "clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs_s__rosidl_typesupport_introspection_c-2ccd2784700dfb71ee80.json",
+					"name" : "clearpath_motor_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clearpath_motor_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clearpath_motor_msgs_uninstall-4760a7dd2df44b353e39.json",
+					"name" : "clearpath_motor_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-46cab6a66096f0d0a519.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs",
+		"source" : "/home/hayoubi23/clearpath_ws/src/clearpath_msgs/clearpath_motor_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

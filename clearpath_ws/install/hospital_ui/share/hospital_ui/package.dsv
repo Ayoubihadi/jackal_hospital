@@ -1,0 +1,6 @@
+source;share/hospital_ui/hook/pythonpath.ps1
+source;share/hospital_ui/hook/pythonpath.dsv
+source;share/hospital_ui/hook/pythonpath.sh
+source;share/hospital_ui/hook/ament_prefix_path.ps1
+source;share/hospital_ui/hook/ament_prefix_path.dsv
+source;share/hospital_ui/hook/ament_prefix_path.sh

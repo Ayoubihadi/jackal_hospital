@@ -1,0 +1,17 @@
+[1.835s] Invoking command in '/home/hayoubi23/clearpath_ws/build/hospital_ui': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/hospital_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hayoubi23/clearpath_ws/build/hospital_ui/build --no-deps symlink_data --force
+[2.238s] running develop
+[2.491s] running egg_info
+[2.513s] writing hospital_ui.egg-info/PKG-INFO
+[2.513s] writing dependency_links to hospital_ui.egg-info/dependency_links.txt
+[2.514s] writing entry points to hospital_ui.egg-info/entry_points.txt
+[2.514s] writing requirements to hospital_ui.egg-info/requires.txt
+[2.514s] writing top-level names to hospital_ui.egg-info/top_level.txt
+[2.560s] reading manifest file 'hospital_ui.egg-info/SOURCES.txt'
+[2.560s] writing manifest file 'hospital_ui.egg-info/SOURCES.txt'
+[2.584s] running build_ext
+[2.584s] Creating /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital-ui.egg-link (link to .)
+[2.584s] Installing hospital_gui script to /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/hospital_ui
+[2.585s] 
+[2.585s] Installed /home/hayoubi23/clearpath_ws/build/hospital_ui
+[2.585s] running symlink_data
+[2.585s] symbolically linking /home/hayoubi23/clearpath_ws/build/hospital_ui/images/hospital_bg.png -> /home/hayoubi23/clearpath_ws/install/hospital_ui/share/hospital_ui/images

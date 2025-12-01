@@ -1,0 +1,26 @@
+[2.348s] Invoking command in '/home/hayoubi23/clearpath_ws/src/jackal_waypoints': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/jackal_waypoints/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/jackal_waypoints/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/jackal_waypoints build --build-base /home/hayoubi23/clearpath_ws/build/jackal_waypoints/build install --record /home/hayoubi23/clearpath_ws/build/jackal_waypoints/install.log --single-version-externally-managed
+[2.722s] running egg_info
+[2.753s] writing ../../build/jackal_waypoints/jackal_waypoints.egg-info/PKG-INFO
+[2.753s] writing dependency_links to ../../build/jackal_waypoints/jackal_waypoints.egg-info/dependency_links.txt
+[2.754s] writing entry points to ../../build/jackal_waypoints/jackal_waypoints.egg-info/entry_points.txt
+[2.754s] writing requirements to ../../build/jackal_waypoints/jackal_waypoints.egg-info/requires.txt
+[2.754s] writing top-level names to ../../build/jackal_waypoints/jackal_waypoints.egg-info/top_level.txt
+[2.821s] reading manifest file '../../build/jackal_waypoints/jackal_waypoints.egg-info/SOURCES.txt'
+[2.823s] writing manifest file '../../build/jackal_waypoints/jackal_waypoints.egg-info/SOURCES.txt'
+[2.823s] running build
+[2.823s] running build_py
+[2.823s] copying jackal_waypoints/regulator.py -> /home/hayoubi23/clearpath_ws/build/jackal_waypoints/build/lib/jackal_waypoints
+[2.824s] running install
+[2.831s] running install_lib
+[2.864s] copying /home/hayoubi23/clearpath_ws/build/jackal_waypoints/build/lib/jackal_waypoints/regulator.py -> /home/hayoubi23/clearpath_ws/install/jackal_waypoints/lib/python3.12/site-packages/jackal_waypoints
+[2.865s] byte-compiling /home/hayoubi23/clearpath_ws/install/jackal_waypoints/lib/python3.12/site-packages/jackal_waypoints/regulator.py to regulator.cpython-312.pyc
+[2.867s] running install_egg_info
+[2.903s] removing '/home/hayoubi23/clearpath_ws/install/jackal_waypoints/lib/python3.12/site-packages/jackal_waypoints-0.0.0-py3.12.egg-info' (and everything under it)
+[2.903s] Copying ../../build/jackal_waypoints/jackal_waypoints.egg-info to /home/hayoubi23/clearpath_ws/install/jackal_waypoints/lib/python3.12/site-packages/jackal_waypoints-0.0.0-py3.12.egg-info
+[2.904s] running install_scripts
+[3.111s] Installing detector script to /home/hayoubi23/clearpath_ws/install/jackal_waypoints/lib/jackal_waypoints
+[3.111s] Installing docking script to /home/hayoubi23/clearpath_ws/install/jackal_waypoints/lib/jackal_waypoints
+[3.112s] Installing regulator script to /home/hayoubi23/clearpath_ws/install/jackal_waypoints/lib/jackal_waypoints
+[3.112s] Installing waypoint_nav script to /home/hayoubi23/clearpath_ws/install/jackal_waypoints/lib/jackal_waypoints
+[3.112s] writing list of installed files to '/home/hayoubi23/clearpath_ws/build/jackal_waypoints/install.log'
+[3.203s] Invoked command in '/home/hayoubi23/clearpath_ws/src/jackal_waypoints' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/jackal_waypoints/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/jackal_waypoints/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/jackal_waypoints build --build-base /home/hayoubi23/clearpath_ws/build/jackal_waypoints/build install --record /home/hayoubi23/clearpath_ws/build/jackal_waypoints/install.log --single-version-externally-managed

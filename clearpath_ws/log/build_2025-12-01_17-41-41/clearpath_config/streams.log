@@ -1,0 +1,20 @@
+[1.657s] Invoking command in '/home/hayoubi23/clearpath_ws/src/clearpath_config': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/clearpath_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/clearpath_config build --build-base /home/hayoubi23/clearpath_ws/build/clearpath_config/build install --record /home/hayoubi23/clearpath_ws/build/clearpath_config/install.log --single-version-externally-managed install_data
+[1.950s] running egg_info
+[1.974s] writing ../../build/clearpath_config/clearpath_config.egg-info/PKG-INFO
+[1.974s] writing dependency_links to ../../build/clearpath_config/clearpath_config.egg-info/dependency_links.txt
+[1.974s] writing requirements to ../../build/clearpath_config/clearpath_config.egg-info/requires.txt
+[1.974s] writing top-level names to ../../build/clearpath_config/clearpath_config.egg-info/top_level.txt
+[2.024s] reading manifest file '../../build/clearpath_config/clearpath_config.egg-info/SOURCES.txt'
+[2.025s] adding license file 'LICENSE'
+[2.027s] writing manifest file '../../build/clearpath_config/clearpath_config.egg-info/SOURCES.txt'
+[2.027s] running build
+[2.027s] running build_py
+[2.032s] running install
+[2.038s] running install_lib
+[2.067s] running install_data
+[2.068s] running install_egg_info
+[2.095s] removing '/home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config-2.8.1-py3.12.egg-info' (and everything under it)
+[2.096s] Copying ../../build/clearpath_config/clearpath_config.egg-info to /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config-2.8.1-py3.12.egg-info
+[2.096s] running install_scripts
+[2.259s] writing list of installed files to '/home/hayoubi23/clearpath_ws/build/clearpath_config/install.log'
+[2.291s] Invoked command in '/home/hayoubi23/clearpath_ws/src/clearpath_config' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/clearpath_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/clearpath_config build --build-base /home/hayoubi23/clearpath_ws/build/clearpath_config/build install --record /home/hayoubi23/clearpath_ws/build/clearpath_config/install.log --single-version-externally-managed install_data

@@ -1,0 +1,15 @@
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/ament_index/resource_index/package_run_dependencies/clearpath_simulator
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/ament_index/resource_index/parent_prefix_path/clearpath_simulator
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/environment/ament_prefix_path.sh
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/environment/ament_prefix_path.dsv
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/environment/path.sh
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/environment/path.dsv
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/local_setup.bash
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/local_setup.sh
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/local_setup.zsh
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/local_setup.dsv
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/package.dsv
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/ament_index/resource_index/packages/clearpath_simulator
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/cmake/clearpath_simulatorConfig.cmake
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/cmake/clearpath_simulatorConfig-version.cmake
+/home/hayoubi23/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/package.xml

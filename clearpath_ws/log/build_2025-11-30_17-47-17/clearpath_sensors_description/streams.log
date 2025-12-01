@@ -1,0 +1,80 @@
+[0.249s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_sensors_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_sensors_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hayoubi23/clearpath_ws/install/clearpath_sensors_description
+[0.751s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.751s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.751s] -- Configuring done (0.3s)
+[0.751s] -- Generating done (0.0s)
+[0.752s] -- Build files have been written to: /home/hayoubi23/clearpath_ws/build/clearpath_sensors_description
+[0.757s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_sensors_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_sensors_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hayoubi23/clearpath_ws/install/clearpath_sensors_description
+[0.758s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_sensors_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_sensors_description -- -j12 -l12
+[0.822s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_sensors_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_sensors_description -- -j12 -l12
+[0.823s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_sensors_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_sensors_description
+[0.835s] -- Install configuration: ""
+[0.835s] -- Execute custom install script
+[0.836s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/axis_dome.stl
+[0.849s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/axis_q62_base.stl
+[0.862s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/axis_q62_top.stl
+[0.876s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/fixposition.stl
+[0.888s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/flir_blackfly.stl
+[0.898s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/gnss_helical.stl
+[0.912s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/gnss_patch.stl
+[0.925s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/gnss_spherical.stl
+[0.936s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/hokuyo_ust.stl
+[0.947s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/hokuyo_utm30.stl
+[0.959s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/novatel_smart6.stl
+[0.970s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/novatel_smart7.stl
+[0.982s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/oakd_lite.dae
+[0.994s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/oakd_pro.dae
+[1.005s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/oakd_pro_w_poe.dae
+[1.017s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/ouster/os1_base.dae
+[1.027s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/ouster/os1_fins.dae
+[1.038s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/ouster/os1_halo.dae
+[1.046s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/ouster/os1_lidar.dae
+[1.059s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/seyond_robin_w.stl
+[1.070s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/sick_lms1xx_collision.stl
+[1.083s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/sick_lms1xx_small.dae
+[1.098s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/axis/axis_dome_fixed.urdf.xacro
+[1.109s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/axis/axis_dome_ptz.urdf.xacro
+[1.123s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/axis/axis_q62.urdf.xacro
+[1.134s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/axis_camera.urdf.xacro
+[1.144s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/chrobotics_um6.urdf.xacro
+[1.156s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/fixposition.urdf.xacro
+[1.167s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/flir_blackfly.urdf.xacro
+[1.176s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/garmin_18x.urdf.xacro
+[1.187s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/gnss_antenna.urdf.xacro
+[1.197s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/hokuyo_ust.urdf.xacro
+[1.210s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel/d415.urdf.xacro
+[1.222s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel/d435.urdf.xacro
+[1.233s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel/d435i.urdf.xacro
+[1.245s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel/d455.urdf.xacro
+[1.257s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel/d456.urdf.xacro
+[1.268s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel_realsense.urdf.xacro
+[1.282s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/luxonis_oakd.urdf.xacro
+[1.294s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/microstrain_gq7.urdf.xacro
+[1.309s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/microstrain_imu.urdf.xacro
+[1.322s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/novatel_smart6.urdf.xacro
+[1.335s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/novatel_smart7.urdf.xacro
+[1.347s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/ouster_os1.urdf.xacro
+[1.357s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/phidgets_spatial.urdf.xacro
+[1.369s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/redshift_um7.urdf.xacro
+[1.381s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/seyond_lidar.urdf.xacro
+[1.394s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/sick_lms1xx.urdf.xacro
+[1.406s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/stereolabs_zed.urdf.xacro
+[1.419s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/swiftnav_duro.urdf.xacro
+[1.432s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/velodyne_lidar.urdf.xacro
+[1.445s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/wiferion.urdf.xacro
+[1.458s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/ament_index/resource_index/package_run_dependencies/clearpath_sensors_description
+[1.471s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/ament_index/resource_index/parent_prefix_path/clearpath_sensors_description
+[1.485s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/environment/ament_prefix_path.sh
+[1.501s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/environment/ament_prefix_path.dsv
+[1.509s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/environment/path.sh
+[1.522s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/environment/path.dsv
+[1.535s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/local_setup.bash
+[1.549s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/local_setup.sh
+[1.560s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/local_setup.zsh
+[1.573s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/local_setup.dsv
+[1.586s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/package.dsv
+[1.600s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/ament_index/resource_index/packages/clearpath_sensors_description
+[1.611s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/cmake/clearpath_sensors_descriptionConfig.cmake
+[1.624s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/cmake/clearpath_sensors_descriptionConfig-version.cmake
+[1.636s] -- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/package.xml
+[1.727s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_sensors_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_sensors_description

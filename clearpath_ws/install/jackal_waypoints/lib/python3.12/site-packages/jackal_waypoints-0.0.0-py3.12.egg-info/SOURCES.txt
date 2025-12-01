@@ -1,0 +1,17 @@
+setup.cfg
+setup.py
+../../build/jackal_waypoints/jackal_waypoints.egg-info/PKG-INFO
+../../build/jackal_waypoints/jackal_waypoints.egg-info/SOURCES.txt
+../../build/jackal_waypoints/jackal_waypoints.egg-info/dependency_links.txt
+../../build/jackal_waypoints/jackal_waypoints.egg-info/entry_points.txt
+../../build/jackal_waypoints/jackal_waypoints.egg-info/requires.txt
+../../build/jackal_waypoints/jackal_waypoints.egg-info/top_level.txt
+../../build/jackal_waypoints/jackal_waypoints.egg-info/zip-safe
+jackal_waypoints/__init__.py
+jackal_waypoints/aruco_docking_node.py
+jackal_waypoints/detector_node.py
+jackal_waypoints/regulator.py
+jackal_waypoints/waypoint_nav.py
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

@@ -1,0 +1,10 @@
+[0.846s] Invoking command in '/home/hayoubi23/clearpath_ws/build/ugv_aruco_docking': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/ugv_aruco_docking -- -j12 -l12
+[1.016s] [ 16%] [32mBuilding CXX object CMakeFiles/docking_node.dir/src/docking_node.cpp.o[0m
+[4.290s] [01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:[m[K In constructor ‘[01m[KDockingNode::[01;32m[KDockingNode[m[K()[m[K’:
+[4.290s] [01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:108:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass PDController[m[K’ has no member named ‘[01m[Kset_target[m[K’
+[4.290s]   108 |     pd_->[01;31m[Kset_target[m[K(Eigen::Vector3d(0.0, 0.0, 0.0));
+[4.290s]       |          [01;31m[K^~~~~~~~~~[m[K
+[8.334s] gmake[2]: *** [CMakeFiles/docking_node.dir/build.make:76: CMakeFiles/docking_node.dir/src/docking_node.cpp.o] Error 1
+[8.334s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/docking_node.dir/all] Error 2
+[8.335s] gmake: *** [Makefile:146: all] Error 2
+[8.336s] Invoked command in '/home/hayoubi23/clearpath_ws/build/ugv_aruco_docking' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/ugv_aruco_docking -- -j12 -l12

@@ -1,0 +1,15 @@
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/DisplayStatus.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Drive.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/DriveFeedback.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Fans.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Feedback.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Lights.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/PinoutCommand.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/PinoutState.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Power.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/RGB.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Status.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/StopStatus.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Temperature.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:srv/ConfigureMcu.idl
+/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:srv/SetPinout.idl

@@ -1,0 +1,91 @@
+[1.839s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_config': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/clearpath_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hayoubi23/clearpath_ws/build/clearpath_config/build --no-deps symlink_data --force
+[2.263s] running develop
+[2.534s] running egg_info
+[2.572s] writing clearpath_config.egg-info/PKG-INFO
+[2.573s] writing dependency_links to clearpath_config.egg-info/dependency_links.txt
+[2.573s] writing requirements to clearpath_config.egg-info/requires.txt
+[2.573s] writing top-level names to clearpath_config.egg-info/top_level.txt
+[2.635s] reading manifest file 'clearpath_config.egg-info/SOURCES.txt'
+[2.638s] writing manifest file 'clearpath_config.egg-info/SOURCES.txt'
+[2.661s] running build_ext
+[2.661s] Creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath-config.egg-link (link to .)
+[2.662s] 
+[2.662s] Installed /home/hayoubi23/clearpath_ws/build/clearpath_config
+[2.662s] running symlink_data
+[2.662s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/resource/clearpath_config -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/ament_index/resource_index/packages
+[2.662s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/package.xml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config
+[2.662s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/dd150/dd150_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.663s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/dd150/dd150_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.663s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/dd150/dd150_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.663s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/dd150/dd150_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.663s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/do150/do150_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.663s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/do150/do150_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.663s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/do150/do150_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.664s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/do150/do150_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.664s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/stereolabs_zed.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.664s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/axis_camera.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.664s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/phidgets_spatial.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.664s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/hokuyo_ust.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.664s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/intel_realsense.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.665s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/velodyne_lidar.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.665s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/luxonis_oakd.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.665s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/sick_lms1xx.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.665s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/garmin_18x.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.665s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/ouster_os1.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.665s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/microstrain_gq7.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.665s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/novatel_smart7.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.666s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/fixposition_xvn.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.666s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/swiftnav_duro.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.666s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/chrobotics_um6.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.666s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/flir_blackfly.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.666s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/novatel_smart6.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.666s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/microstrain_imu.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.667s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/redshift_um7.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.667s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/sensors/seyond_lidar.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.667s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/manipulators/grippers/robotiq_2f_85.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.667s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/manipulators/grippers/robotiq_2f_140.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.667s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/manipulators/grippers/kinova_2f_lite.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.667s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/manipulators/arms/kinova_gen3_lite.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.667s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/manipulators/arms/kinova_gen3_7dof.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.668s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/manipulators/arms/kinova_gen3_6dof.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.668s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/manipulators/arms/universal_robots.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.668s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a300/a300_amp.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.668s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a300/a300_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.668s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a300/a300_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.668s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a300/a300_omni.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.668s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a300/a300_fwd.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.668s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a300/a300_observer.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.669s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a300/a300_rwd.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.669s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a300/a300_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.669s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/w200/w200_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.669s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/w200/w200_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.669s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/w200/w200_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.669s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/w200/w200_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.669s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/do100/do100_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.670s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/do100/do100_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.670s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/do100/do100_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.670s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/do100/do100_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.670s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/dd100/dd100_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.670s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/dd100/dd100_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.670s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/dd100/dd100_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.671s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/dd100/dd100_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.671s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/j100/j100_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.671s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/j100/j100_microstrain_gq7.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.671s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/j100/j100_sample.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.671s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/j100/j100_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.671s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/j100/j100_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.671s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/j100/j100_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.672s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a200/a200_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.672s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a200/a200_observer.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.672s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a200/a200_sample.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.672s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a200/a200_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.672s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a200/a200_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.672s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/a200/a200_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.672s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/middleware/fastrtps_simple.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.673s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/middleware/zenoh.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.673s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/middleware/fastrtps_server.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.673s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/middleware/fastrtps_simple_w_peers.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.673s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/r100/r100_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.673s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/r100/r100_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.673s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/r100/r100_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.673s] symbolically linking /home/hayoubi23/clearpath_ws/build/clearpath_config/clearpath_config/sample/r100/r100_dual_laser_hokuyo.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample

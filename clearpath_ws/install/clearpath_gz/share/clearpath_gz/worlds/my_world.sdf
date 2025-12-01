@@ -1,0 +1,1032 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<sdf version='1.7'>
+
+  <world name='my_world'>
+
+    <!-- ===== Physique + plugins système (obligatoire pour sensors etc.) ===== -->
+    <physics type='ode'>
+      <max_step_size>0.003</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+      <gravity>0 0 -9.81</gravity>
+    </physics>
+
+    <plugin name='gz::sim::systems::Physics' filename='libgz-sim-physics-system.so'/>
+    <plugin name='gz::sim::systems::UserCommands' filename='libgz-sim-user-commands-system.so'/>
+    <plugin name='gz::sim::systems::SceneBroadcaster' filename='libgz-sim-scene-broadcaster-system.so'/>
+    <plugin name='gz::sim::systems::Sensors' filename='libgz-sim-sensors-system.so'>
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin name='gz::sim::systems::Imu' filename='libgz-sim-imu-system.so'/>
+    <plugin name='gz::sim::systems::NavSat' filename='libgz-sim-navsat-system.so'/>
+
+    <!-- ===== Scène / éclairage ===== -->
+    <scene>
+      <ambient>0.6 0.6 0.6 1</ambient>
+      <background>0.8 0.8 0.85 1</background>
+      <shadows>1</shadows>
+      <grid>false</grid>
+    </scene>
+
+    <light name='sun' type='directional'>
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 -0.4 0</pose>
+      <diffuse>1 1 1 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <constant>0.9</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <!-- Coordonnées GPS virtuelles -->
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <latitude_deg>0</latitude_deg>
+      <longitude_deg>0</longitude_deg>
+      <elevation>0</elevation>
+      <heading_deg>0</heading_deg>
+    </spherical_coordinates>
+
+    <!-- ===== Sol global (grand plancher gris 80x80) ===== -->
+    <model name="floor_plane">
+      <static>true</static>
+      <pose>0 0 0 0 0 0</pose>
+      <link name="link">
+        <collision name="c">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>80 80</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="v">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>80 80</size>
+            </plane>
+          </geometry>
+          <material>
+            <ambient>0.9 0.9 0.9 1</ambient>
+            <diffuse>0.9 0.9 0.9 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ===== Environnement hôpital complet ===== -->
+    <model name="hospital_env">
+      <static>true</static>
+
+      <!-- ================= Couloir (20x4) ================= -->
+      <!-- Mur haut du couloir -->
+      <link name="corridor_top_seg1">
+        <pose>-8.9 2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>2.2 0.1 2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="corridor_top_seg2">
+        <pose>0.5 2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>13.4 0.1 2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>13.4 0.1 2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="corridor_top_seg3">
+        <pose>9.4 2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>1.2 0.1 2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>1.2 0.1 2</size></box></geometry>
+        </visual>
+      </link>
+
+      <!-- Mur bas du couloir -->
+      <link name="corridor_bottom_seg1">
+        <pose>-1.9 -2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>16.2 0.1 2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>16.2 0.1 2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="corridor_bottom_seg2">
+        <pose>8.9 -2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>2.2 0.1 2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>2.2 0.1 2</size></box></geometry>
+        </visual>
+      </link>
+
+      <!-- Bouchons extrémités couloir -->
+      <link name="corridor_cap_w">
+        <pose>-10 0 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>0.2 4.2 2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.2 4.2 2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="corridor_cap_e">
+        <pose>10 0 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>0.2 4.2 2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.2 4.2 2</size></box></geometry>
+        </visual>
+      </link>
+
+      <!-- ================= Chambre (12x12) ================= -->
+      <link name="room_w">
+        <pose>2 8 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="room_e">
+        <pose>14 8 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="room_n">
+        <pose>8 14 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>12 0.1 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>12 0.1 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <!-- Mur sud de la chambre (ouverture porte milieu) -->
+      <link name="room_s_left">
+        <pose>4.6 2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="room_s_right">
+        <pose>11.4 2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <!-- ================= Lab A ================= -->
+      <link name="labA_w">
+        <pose>-13 8 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="labA_e">
+        <pose>-1 8 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="labA_n">
+        <pose>-7 14 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>12 0.1 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>12 0.1 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="labA_s_left">
+        <pose>-10.4 2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="labA_s_right">
+        <pose>-3.6 2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <!-- ================= Lab B ================= -->
+      <link name="labB_w">
+        <pose>1 -8 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="labB_e">
+        <pose>13 -8 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.1 12 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="labB_s">
+        <pose>7 -14 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>12 0.1 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>12 0.1 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="labB_n_left">
+        <pose>3.6 -2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="labB_n_right">
+        <pose>10.4 -2 1 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>5.2 0.1 2.2</size></box></geometry>
+        </visual>
+      </link>
+
+      <!-- ========================================================= -->
+      <!--   STATIONS DE PRÉLÈVEMENT (FORME EN U, 180°),             -->
+      <!--   PAROIS PLUS ÉPAISSES (0.10 m) ET PLUS HAUTES (0.45 m),   -->
+      <!--   AUCUNE TABLETTE NI SOCLE,                               -->
+      <!--   PANNEAU ARUCO DÉCALÉ EN AVANT (y=-0.05)                  -->
+      <!--   TAILLE PANNEAU 20cm x 20cm                              -->
+      <!-- ========================================================= -->
+
+      <!-- =================== CHAMBRE OUEST =================== -->
+      <link name="pickup_station_1">
+        <pose>2.4 10.0 0 0 0 -1.57</pose>
+
+        <!-- Paroi gauche -->
+        <collision name="ps1_left_wall_c">
+          <geometry>
+            <box><size>0.10 0.25 0.45</size></box>
+          </geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps1_left_wall_v">
+          <geometry>
+            <box><size>0.10 0.25 0.45</size></box>
+          </geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <!-- Paroi droite -->
+        <collision name="ps1_right_wall_c">
+          <geometry>
+            <box><size>0.10 0.25 0.45</size></box>
+          </geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps1_right_wall_v">
+          <geometry>
+            <box><size>0.10 0.25 0.45</size></box>
+          </geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <!-- Paroi fond -->
+        <collision name="ps1_back_wall_c">
+          <geometry>
+            <box><size>0.30 0.10 0.45</size></box>
+          </geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps1_back_wall_v">
+          <geometry>
+            <box><size>0.30 0.10 0.45</size></box>
+          </geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <!-- Panneau ArUco décalé vers l'intérieur -->
+<!-- Panneau ArUco (plane + texture) -->
+<!-- Remplace tout le bloc panneau de ps1 par ça -->
+<!-- COLLISION (plane) -->
+<!-- Panneau ArUco (plane) — AVANCÉ VERS +Y et face tournée vers le robot -->
+<!-- ====================== Panneau ArUco ====================== -->
+
+
+      </link>
+
+      <link name="pickup_station_2">
+        <pose>2.4 8.0 0 0 0 -1.57</pose>
+
+        <collision name="ps2_left_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps2_left_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps2_right_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps2_right_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps2_back_wall_c">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps2_back_wall_v">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps2_aruco_panel_c">
+          <geometry><box><size>0.20 0.01 0.20</size></box></geometry>
+          <pose>0 -0.05 0.45 0 0 0</pose>
+        </collision>
+        <visual name="ps2_aruco_panel_v">
+          <geometry><box><size>0.20 0.01 0.20</size></box></geometry>
+          <pose>0 -0.05 0.45 0 0 0</pose>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+          </material>
+        </visual>
+      </link>
+
+      <link name="pickup_station_3">
+        <pose>2.4 6.0 0 0 0 -1.57</pose>
+
+        <collision name="ps3_left_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps3_left_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps3_right_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps3_right_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps3_back_wall_c">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps3_back_wall_v">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+<!-- ====================== Panneau ArUco ====================== -->
+<!-- ====================== Panneau ArUco ====================== -->
+        <collision name="ps3_aruco_panel_c">
+          <geometry>
+            <box><size>0.001 0.001 0.001</size></box>
+          </geometry>
+          <!-- même position -->
+          <pose>0 -0.04 0.25 0 0 3.1416</pose>   <!-- ⬅ rotation 180° (π rad) -->
+        </collision>
+
+        <visual name="ps3_aruco_panel_v">
+          <geometry>
+            <mesh>
+              <uri>file://../meshes/my_world/aruco_plane.obj</uri>
+            </mesh>
+          </geometry>
+          <!-- même offset + rotation -->
+          <pose>0 -0.04 0.25 0 0 3.1416</pose>
+        </visual>
+        <!-- ============================================================ -->
+
+      </link>
+
+      <!-- =================== CHAMBRE EST =================== -->
+      <link name="pickup_station_4">
+        <pose>13.6 10.0 0 0 0 1.57</pose>
+
+        <collision name="ps4_left_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps4_left_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps4_right_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps4_right_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps4_back_wall_c">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps4_back_wall_v">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps4_aruco_panel_c">
+          <geometry><box><size>0.20 0.01 0.20</size></box></geometry>
+          <pose>0 -0.05 0.45 0 0 0</pose>
+        </collision>
+        <visual name="ps4_aruco_panel_v">
+          <geometry><box><size>0.20 0.01 0.20</size></box></geometry>
+          <pose>0 -0.05 0.45 0 0 0</pose>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+          </material>
+        </visual>
+      </link>
+
+      <link name="pickup_station_5">
+        <pose>13.6 8.0 0 0 0 1.57</pose>
+
+        <collision name="ps5_left_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps5_left_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps5_right_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps5_right_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps5_back_wall_c">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps5_back_wall_v">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps5_aruco_panel_c">
+          <geometry><box><size>0.20 0.01 0.20</size></box></geometry>
+          <pose>0 -0.05 0.45 0 0 0</pose>
+        </collision>
+        <visual name="ps5_aruco_panel_v">
+          <geometry><box><size>0.20 0.01 0.20</size></box></geometry>
+          <pose>0 -0.05 0.45 0 0 0</pose>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+          </material>
+        </visual>
+      </link>
+
+      <link name="pickup_station_6">
+        <pose>13.6 6.0 0 0 0 1.57</pose>
+
+        <collision name="ps6_left_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps6_left_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps6_right_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps6_right_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps6_back_wall_c">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+        </collision>
+        <visual name="ps6_back_wall_v">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="ps6_aruco_panel_c">
+          <geometry><box><size>0.20 0.01 0.20</size></box></geometry>
+          <pose>0 -0.05 0.45 0 0 0</pose>
+        </collision>
+        <visual name="ps6_aruco_panel_v">
+          <geometry><box><size>0.20 0.01 0.20</size></box></geometry>
+          <pose>0 -0.05 0.45 0 0 0</pose>
+          <material>
+            <ambient>1 1 1 1</ambient>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+          </material>
+        </visual>
+      </link>
+
+      <!-- =================== LAB A STATIONS =================== -->
+      <link name="labA_station_1">
+        <pose>-12.6 10.0 0 0 0 -1.57</pose>
+
+        <collision name="labA1_left_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labA1_left_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labA1_right_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labA1_right_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labA1_back_wall_c">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labA1_back_wall_v">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labA1_aruco_panel_c">
+          <geometry><box><size>0.001 0.001 0.001</size></box></geometry>
+          <pose>0 -0.04 0.25 0 0 3.1416</pose>
+        </collision>
+        <visual name="labA1_aruco_panel_v">
+          <geometry><mesh><uri>file://../meshes/my_world/aruco_plane_id11.obj</uri></mesh></geometry>
+          <pose>0 -0.04 0.25 0 0 3.1416</pose>
+        </visual>
+
+      </link>
+
+      <link name="labA_station_2">
+        <pose>-12.6 9.0 0 0 0 -1.57</pose>
+
+        <collision name="labA2_left_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labA2_left_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labA2_right_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labA2_right_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labA2_back_wall_c">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labA2_back_wall_v">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labA2_aruco_panel_c">
+          <geometry><box><size>0.001 0.001 0.001</size></box></geometry>
+          <pose>0 -0.04 0.25 0 0 3.1416</pose>
+        </collision>
+        <visual name="labA2_aruco_panel_v">
+          <geometry><mesh><uri>file://../meshes/my_world/aruco_plane_id12.obj</uri></mesh></geometry>
+          <pose>0 -0.04 0.25 0 0 3.1416</pose>
+        </visual>
+
+      </link>
+
+      <!-- =================== LAB B STATIONS =================== -->
+      <link name="labB_station_1">
+        <pose>1.4 -6.0 0 0 0 -1.57</pose>
+
+        <collision name="labB1_left_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labB1_left_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labB1_right_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labB1_right_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labB1_back_wall_c">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labB1_back_wall_v">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labB1_aruco_panel_c">
+          <geometry><box><size>0.001 0.001 0.001</size></box></geometry>
+          <pose>0 -0.04 0.25 0 0 3.1416</pose>
+        </collision>
+        <visual name="labB1_aruco_panel_v">
+          <geometry><mesh><uri>file://../meshes/my_world/aruco_plane_id13.obj</uri></mesh></geometry>
+          <pose>0 -0.04 0.25 0 0 3.1416</pose>
+        </visual>
+
+      </link>
+
+      <link name="labB_station_2">
+        <pose>1.4 -7.0 0 0 0 -1.57</pose>
+
+        <collision name="labB2_left_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labB2_left_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>-0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labB2_right_wall_c">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labB2_right_wall_v">
+          <geometry><box><size>0.10 0.25 0.45</size></box></geometry>
+          <pose>0.175 0 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labB2_back_wall_c">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+        </collision>
+        <visual name="labB2_back_wall_v">
+          <geometry><box><size>0.30 0.10 0.45</size></box></geometry>
+          <pose>0 -0.10 0.225 0 0 0</pose>
+          <material>
+            <ambient>0.8 0.8 0.9 1</ambient>
+            <diffuse>0.8 0.8 0.9 1</diffuse>
+          </material>
+        </visual>
+
+        <collision name="labB2_aruco_panel_c">
+          <geometry><box><size>0.001 0.001 0.001</size></box></geometry>
+          <pose>0 -0.04 0.25 0 0 3.1416</pose>
+        </collision>
+        <visual name="labB2_aruco_panel_v">
+          <geometry><mesh><uri>file://../meshes/my_world/aruco_plane_id14.obj</uri></mesh></geometry>
+          <pose>0 -0.04 0.25 0 0 3.1416</pose>
+        </visual>
+
+      </link>
+
+      <!-- ================= Station de recharge du Jackal ================= -->
+      <link name="charging_station">
+        <pose>5.0 2.4 0 0 0 1.5707</pose>
+
+        <collision name="dock_back_c">
+          <geometry>
+            <box><size>0.05 0.70 0.10</size></box>
+          </geometry>
+          <pose>0 0 0.05 0 0 0</pose>
+        </collision>
+        <visual name="dock_back_v">
+          <geometry>
+            <box><size>0.05 0.70 0.10</size></box>
+          </geometry>
+          <pose>0 0 0.05 0 0 0</pose>
+        </visual>
+
+        <collision name="dock_left_c">
+          <geometry>
+            <box><size>0.40 0.05 0.08</size></box>
+          </geometry>
+          <pose>0.20 0.30 0.04 0 0 0</pose>
+        </collision>
+        <visual name="dock_left_v">
+          <geometry>
+            <box><size>0.40 0.05 0.08</size></box>
+          </geometry>
+          <pose>0.20 0.30 0.04 0 0 0</pose>
+        </visual>
+
+        <collision name="dock_right_c">
+          <geometry>
+            <box><size>0.40 0.05 0.08</size></box>
+          </geometry>
+          <pose>0.20 -0.30 0.04 0 0 0</pose>
+        </collision>
+        <visual name="dock_right_v">
+          <geometry>
+            <box><size>0.40 0.05 0.08</size></box>
+          </geometry>
+          <pose>0.20 -0.30 0.04 0 0 0</pose>
+        </visual>
+      </link>
+
+      <!-- ================= Murs périphériques + sol intérieur ================= -->
+      <link name="outer_n">
+        <pose>0 16 1.25 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>32 0.2 2.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>32 0.2 2.5</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="outer_s">
+        <pose>0 -16 1.25 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>32 0.2 2.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>32 0.2 2.5</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="outer_w">
+        <pose>-16 0 1.25 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>0.2 32 2.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.2 32 2.5</size></box></geometry>
+        </visual>
+      </link>
+
+      <link name="outer_e">
+        <pose>16 0 1.25 0 0 0</pose>
+        <collision name="c">
+          <geometry><box><size>0.2 32 2.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.2 32 2.5</size></box></geometry>
+        </visual>
+      </link>
+
+      <!-- sol intérieur propre hôpital -->
+      <link name="full_floor_vis">
+        <pose>0 0 0.01 0 0 0</pose>
+        <visual name="clean_tile">
+          <geometry>
+            <box><size>30 30 0.02</size></box>
+          </geometry>
+          <material>
+            <ambient>0.80 0.88 0.95 1</ambient>
+            <diffuse>0.80 0.88 0.95 1</diffuse>
+            <specular>0.9 0.9 0.9 1</specular>
+            <shininess>90</shininess>
+          </material>
+        </visual>
+      </link>
+
+      <!-- bande de guidage visuelle dans le couloir -->
+      <link name="corridor_stripe">
+        <pose>0 0 0.015 0 0 0</pose>
+        <visual name="stripe_visual">
+          <geometry>
+            <box><size>20 0.5 0.01</size></box>
+          </geometry>
+          <material>
+            <ambient>0.50 0.75 0.95 1</ambient>
+            <diffuse>0.50 0.75 0.95 1</diffuse>
+          </material>
+        </visual>
+      </link>
+
+      <!-- Spawns / repères -->
+      <link name="spawn_initial">
+        <pose>0 0 0.05 0 0 0</pose>
+      </link>
+
+      <link name="spawn_room">
+        <pose>8 8 0.05 0 0 0</pose>
+      </link>
+
+      <link name="spawn_labA">
+        <pose>-7 8 0.05 0 0 0</pose>
+      </link>
+
+      <link name="spawn_labB">
+        <pose>7 -8 0.05 0 0 0</pose>
+      </link>
+
+    </model>
+  </world>
+</sdf>

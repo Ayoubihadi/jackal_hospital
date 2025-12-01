@@ -1,0 +1,80 @@
+[0.432s] Invoking command in '/home/hayoubi23/clearpath_ws/build/opennav_following_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/opennav_following_msgs -- -j12 -l12
+[0.453s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.491s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.554s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.560s] -- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[0.582s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.591s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.603s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.616s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.636s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.669s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.679s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.680s] -- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)
+[0.991s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.257s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.362s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.363s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.585s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.629s] -- Configuring done (1.2s)
+[1.661s] -- Generating done (0.0s)
+[1.671s] -- Build files have been written to: /home/hayoubi23/clearpath_ws/build/opennav_following_msgs
+[1.700s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[1.707s] [  2%] Built target ament_cmake_python_symlink_opennav_following_msgs
+[1.915s] running egg_info
+[1.916s] creating opennav_following_msgs.egg-info
+[1.937s] writing opennav_following_msgs.egg-info/PKG-INFO
+[1.937s] writing dependency_links to opennav_following_msgs.egg-info/dependency_links.txt
+[1.937s] writing top-level names to opennav_following_msgs.egg-info/top_level.txt
+[1.937s] writing manifest file 'opennav_following_msgs.egg-info/SOURCES.txt'
+[2.000s] reading manifest file 'opennav_following_msgs.egg-info/SOURCES.txt'
+[2.001s] writing manifest file 'opennav_following_msgs.egg-info/SOURCES.txt'
+[2.002s] [  2%] Built target opennav_following_msgs__rosidl_generator_type_description
+[2.011s] [  5%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.019s] [  8%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.025s] [  8%] Built target ament_cmake_python_build_opennav_following_msgs_egg
+[2.500s] [  8%] Built target opennav_following_msgs__cpp
+[2.528s] [ 14%] [32mBuilding C object CMakeFiles/opennav_following_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_following_msgs/action/detail/follow_object__type_support.c.o[0m
+[2.528s] [ 14%] [32mBuilding C object CMakeFiles/opennav_following_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_following_msgs/action/detail/follow_object__functions.c.o[0m
+[2.528s] [ 17%] [32mBuilding C object CMakeFiles/opennav_following_msgs__rosidl_generator_c.dir/rosidl_generator_c/opennav_following_msgs/action/detail/follow_object__description.c.o[0m
+[2.675s] [ 20%] [32m[1mLinking C shared library libopennav_following_msgs__rosidl_generator_c.so[0m
+[2.708s] [ 20%] Built target opennav_following_msgs__rosidl_generator_c
+[2.718s] [ 26%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.718s] [ 26%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.720s] [ 29%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.720s] [ 32%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.720s] [ 35%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.720s] [ 38%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.123s] [ 41%] [32mBuilding CXX object CMakeFiles/opennav_following_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/opennav_following_msgs/action/follow_object__type_support.cpp.o[0m
+[3.206s] [ 44%] [32mBuilding C object CMakeFiles/opennav_following_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/opennav_following_msgs/action/detail/follow_object__type_support.c.o[0m
+[3.273s] [ 47%] [32m[1mLinking C shared library libopennav_following_msgs__rosidl_typesupport_introspection_c.so[0m
+[3.318s] [ 47%] Built target opennav_following_msgs__rosidl_typesupport_introspection_c
+[3.428s] [ 50%] [32mBuilding CXX object CMakeFiles/opennav_following_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/opennav_following_msgs/action/follow_object__type_support.cpp.o[0m
+[3.482s] [ 52%] [32mBuilding CXX object CMakeFiles/opennav_following_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/opennav_following_msgs/action/detail/follow_object__type_support.cpp.o[0m
+[3.509s] [ 55%] [32m[1mLinking CXX shared library libopennav_following_msgs__rosidl_typesupport_c.so[0m
+[3.546s] [ 55%] Built target opennav_following_msgs__rosidl_typesupport_c
+[3.663s] [ 58%] [32mBuilding CXX object CMakeFiles/opennav_following_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/opennav_following_msgs/action/detail/follow_object__type_support_c.cpp.o[0m
+[3.678s] [ 61%] [32mBuilding CXX object CMakeFiles/opennav_following_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/opennav_following_msgs/action/detail/dds_fastrtps/follow_object__type_support.cpp.o[0m
+[3.939s] [ 64%] [32m[1mLinking CXX shared library libopennav_following_msgs__rosidl_typesupport_cpp.so[0m
+[4.014s] [ 64%] Built target opennav_following_msgs__rosidl_typesupport_cpp
+[4.388s] [ 67%] [32m[1mLinking CXX shared library libopennav_following_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[4.461s] [ 67%] Built target opennav_following_msgs__rosidl_typesupport_introspection_cpp
+[4.546s] [ 70%] [32m[1mLinking CXX shared library libopennav_following_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[4.648s] [ 73%] [32m[1mLinking CXX shared library libopennav_following_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.661s] [ 73%] Built target opennav_following_msgs__rosidl_typesupport_fastrtps_c
+[4.723s] [ 73%] Built target opennav_following_msgs__rosidl_typesupport_fastrtps_cpp
+[4.749s] [ 73%] Built target opennav_following_msgs
+[4.777s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[6.163s] [ 76%] Built target opennav_following_msgs__py
+[6.181s] [ 79%] [32mBuilding C object CMakeFiles/opennav_following_msgs__rosidl_generator_py.dir/rosidl_generator_py/opennav_following_msgs/action/_follow_object_s.c.o[0m
+[6.390s] [ 82%] [32m[1mLinking C shared library libopennav_following_msgs__rosidl_generator_py.so[0m
+[6.430s] [ 82%] Built target opennav_following_msgs__rosidl_generator_py
+[6.447s] [ 91%] [32mBuilding C object CMakeFiles/opennav_following_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/opennav_following_msgs/_opennav_following_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[6.447s] [ 91%] [32mBuilding C object CMakeFiles/opennav_following_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/opennav_following_msgs/_opennav_following_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[6.447s] [ 91%] [32mBuilding C object CMakeFiles/opennav_following_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/opennav_following_msgs/_opennav_following_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[6.554s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/opennav_following_msgs/opennav_following_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[6.554s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/opennav_following_msgs/opennav_following_msgs_s__rosidl_typesupport_c.so[0m
+[6.556s] [100%] [32m[1mLinking C shared module rosidl_generator_py/opennav_following_msgs/opennav_following_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[6.580s] [100%] Built target opennav_following_msgs_s__rosidl_typesupport_introspection_c
+[6.580s] [100%] Built target opennav_following_msgs_s__rosidl_typesupport_c
+[6.582s] [100%] Built target opennav_following_msgs_s__rosidl_typesupport_fastrtps_c

@@ -1,0 +1,28 @@
+mtllib aruco_plane.mtl
+o plane
+
+# 4 sommets dans le plan XZ (largeur/hauteur = 0.20 m)
+v -0.10 0.00 -0.10
+v  0.10 0.00 -0.10
+v  0.10 0.00  0.10
+v -0.10 0.00  0.10
+
+vt 0.0 0.0
+vt 1.0 0.0
+vt 1.0 1.0
+vt 0.0 1.0
+
+# Normales avant (+Y) et arrière (−Y) pour double face
+vn 0.0  1.0 0.0
+vn 0.0 -1.0 0.0
+
+usemtl aruco
+s off
+
+# Face avant (regardant vers +Y)
+f 1/1/1 2/2/1 3/3/1
+f 1/1/1 3/3/1 4/4/1
+
+# Face arrière (regardant vers −Y) — triangles inversés
+f 3/3/2 2/2/2 1/1/2
+f 4/4/2 3/3/2 1/1/2

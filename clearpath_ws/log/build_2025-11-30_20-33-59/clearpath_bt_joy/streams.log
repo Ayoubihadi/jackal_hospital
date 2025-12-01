@@ -1,0 +1,22 @@
+[2.337s] Invoking command in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_bt_joy': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/clearpath_bt_joy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/clearpath_bt_joy build --build-base /home/hayoubi23/clearpath_ws/build/clearpath_bt_joy/build install --record /home/hayoubi23/clearpath_ws/build/clearpath_bt_joy/install.log --single-version-externally-managed install_data
+[2.632s] running egg_info
+[2.656s] writing ../../../build/clearpath_bt_joy/clearpath_bt_joy.egg-info/PKG-INFO
+[2.656s] writing dependency_links to ../../../build/clearpath_bt_joy/clearpath_bt_joy.egg-info/dependency_links.txt
+[2.656s] writing entry points to ../../../build/clearpath_bt_joy/clearpath_bt_joy.egg-info/entry_points.txt
+[2.656s] writing requirements to ../../../build/clearpath_bt_joy/clearpath_bt_joy.egg-info/requires.txt
+[2.656s] writing top-level names to ../../../build/clearpath_bt_joy/clearpath_bt_joy.egg-info/top_level.txt
+[2.704s] reading manifest file '../../../build/clearpath_bt_joy/clearpath_bt_joy.egg-info/SOURCES.txt'
+[2.705s] adding license file 'LICENSE'
+[2.705s] writing manifest file '../../../build/clearpath_bt_joy/clearpath_bt_joy.egg-info/SOURCES.txt'
+[2.705s] running build
+[2.705s] running build_py
+[2.705s] running install
+[2.712s] running install_lib
+[2.736s] running install_data
+[2.736s] running install_egg_info
+[2.761s] removing '/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy/lib/python3.12/site-packages/clearpath_bt_joy-2.8.2-py3.12.egg-info' (and everything under it)
+[2.761s] Copying ../../../build/clearpath_bt_joy/clearpath_bt_joy.egg-info to /home/hayoubi23/clearpath_ws/install/clearpath_bt_joy/lib/python3.12/site-packages/clearpath_bt_joy-2.8.2-py3.12.egg-info
+[2.762s] running install_scripts
+[2.910s] Installing clearpath_bt_joy_cutoff_node script to /home/hayoubi23/clearpath_ws/install/clearpath_bt_joy/lib/clearpath_bt_joy
+[2.911s] writing list of installed files to '/home/hayoubi23/clearpath_ws/build/clearpath_bt_joy/install.log'
+[2.935s] Invoked command in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_bt_joy' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/clearpath_bt_joy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/clearpath_bt_joy build --build-base /home/hayoubi23/clearpath_ws/build/clearpath_bt_joy/build install --record /home/hayoubi23/clearpath_ws/build/clearpath_bt_joy/install.log --single-version-externally-managed install_data

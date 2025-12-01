@@ -1,0 +1,43 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/hayoubi23/clearpath_ws/build/clearpath_mounts_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/disk.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/fath_pivot_mount.dae
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/fath_pivot_mount_base.dae
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_20.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_40.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_60.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_80.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_horizontal.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_horizontal_large.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_vertical.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/riser_1x7.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/riser_8x7.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/sick_inverted.dae
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/sick_upright.stl
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/disk.urdf.xacro
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/fath_pivot.urdf.xacro
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/pacs/bracket.urdf.xacro
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/pacs/riser.urdf.xacro
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/pacs/riser_leg.urdf.xacro
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/post.urdf.xacro
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/sick.urdf.xacro
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/ament_index/resource_index/package_run_dependencies/clearpath_mounts_description
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/ament_index/resource_index/parent_prefix_path/clearpath_mounts_description
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/path.sh
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/path.dsv
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.bash
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.sh
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.zsh
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.dsv
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/package.dsv
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/ament_index/resource_index/packages/clearpath_mounts_description
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/cmake/clearpath_mounts_descriptionConfig.cmake
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/cmake/clearpath_mounts_descriptionConfig-version.cmake
+-- Symlinking: /home/hayoubi23/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/package.xml

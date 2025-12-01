@@ -1,0 +1,9 @@
+[0.430s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs -- -j12 -l12
+[0.488s] [  0%] Built target clearpath_motor_msgs__rosidl_generator_type_description
+[0.488s] failed to create symbolic link '/home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs/ament_cmake_python/clearpath_motor_msgs/clearpath_motor_msgs' because existing path cannot be removed: Is a directory
+[0.488s] gmake[2]: *** [CMakeFiles/ament_cmake_python_symlink_clearpath_motor_msgs.dir/build.make:70: CMakeFiles/ament_cmake_python_symlink_clearpath_motor_msgs] Error 1
+[0.488s] gmake[1]: *** [CMakeFiles/Makefile2:452: CMakeFiles/ament_cmake_python_symlink_clearpath_motor_msgs.dir/all] Error 2
+[0.488s] gmake[1]: *** Waiting for unfinished jobs....
+[0.501s] [  0%] Built target clearpath_motor_msgs__cpp
+[0.525s] [ 27%] Built target clearpath_motor_msgs__rosidl_generator_c
+[0.526s] gmake: *** [Makefile:146: all] Error 2

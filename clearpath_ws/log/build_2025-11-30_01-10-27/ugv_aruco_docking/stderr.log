@@ -1,0 +1,7 @@
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:[m[K In constructor ‘[01m[KDockingNode::[01;32m[KDockingNode[m[K()[m[K’:
+[01m[K/home/hayoubi23/clearpath_ws/src/ugv_aruco_docking/ugv_aruco_docking/src/docking_node.cpp:108:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass PDController[m[K’ has no member named ‘[01m[Kset_target[m[K’
+  108 |     pd_->[01;31m[Kset_target[m[K(Eigen::Vector3d(0.0, 0.0, 0.0));
+      |          [01;31m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/docking_node.dir/build.make:76: CMakeFiles/docking_node.dir/src/docking_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/docking_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

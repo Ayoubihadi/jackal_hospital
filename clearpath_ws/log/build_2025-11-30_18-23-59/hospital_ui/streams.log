@@ -1,0 +1,34 @@
+[1.906s] Invoking command in '/home/hayoubi23/clearpath_ws/src/hospital_ui': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/hospital_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hospital_ui build --build-base /home/hayoubi23/clearpath_ws/build/hospital_ui/build install --record /home/hayoubi23/clearpath_ws/build/hospital_ui/install.log --single-version-externally-managed install_data
+[2.215s] running egg_info
+[2.215s] creating ../../build/hospital_ui/hospital_ui.egg-info
+[2.236s] writing ../../build/hospital_ui/hospital_ui.egg-info/PKG-INFO
+[2.237s] writing dependency_links to ../../build/hospital_ui/hospital_ui.egg-info/dependency_links.txt
+[2.237s] writing entry points to ../../build/hospital_ui/hospital_ui.egg-info/entry_points.txt
+[2.237s] writing requirements to ../../build/hospital_ui/hospital_ui.egg-info/requires.txt
+[2.237s] writing top-level names to ../../build/hospital_ui/hospital_ui.egg-info/top_level.txt
+[2.237s] writing manifest file '../../build/hospital_ui/hospital_ui.egg-info/SOURCES.txt'
+[2.284s] reading manifest file '../../build/hospital_ui/hospital_ui.egg-info/SOURCES.txt'
+[2.284s] writing manifest file '../../build/hospital_ui/hospital_ui.egg-info/SOURCES.txt'
+[2.285s] running build
+[2.285s] running build_py
+[2.285s] creating /home/hayoubi23/clearpath_ws/build/hospital_ui/build
+[2.285s] creating /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib
+[2.285s] creating /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib/hospital_ui
+[2.285s] copying hospital_ui/gui.py -> /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib/hospital_ui
+[2.285s] copying hospital_ui/__init__.py -> /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib/hospital_ui
+[2.285s] running install
+[2.292s] running install_lib
+[2.315s] creating /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui
+[2.315s] copying /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib/hospital_ui/gui.py -> /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui
+[2.315s] copying /home/hayoubi23/clearpath_ws/build/hospital_ui/build/lib/hospital_ui/__init__.py -> /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui
+[2.316s] byte-compiling /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui/gui.py to gui.cpython-312.pyc
+[2.318s] byte-compiling /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui/__init__.py to __init__.cpython-312.pyc
+[2.318s] running install_data
+[2.318s] creating /home/hayoubi23/clearpath_ws/install/hospital_ui/share/hospital_ui/images
+[2.318s] copying images/hospital_bg.png -> /home/hayoubi23/clearpath_ws/install/hospital_ui/share/hospital_ui/images
+[2.319s] running install_egg_info
+[2.351s] Copying ../../build/hospital_ui/hospital_ui.egg-info to /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages/hospital_ui-0.0.1-py3.12.egg-info
+[2.352s] running install_scripts
+[2.509s] Installing hospital_gui script to /home/hayoubi23/clearpath_ws/install/hospital_ui/lib/hospital_ui
+[2.510s] writing list of installed files to '/home/hayoubi23/clearpath_ws/build/hospital_ui/install.log'
+[2.551s] Invoked command in '/home/hayoubi23/clearpath_ws/src/hospital_ui' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/hospital_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/hospital_ui/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hospital_ui build --build-base /home/hayoubi23/clearpath_ws/build/hospital_ui/build install --record /home/hayoubi23/clearpath_ws/build/hospital_ui/install.log --single-version-externally-managed install_data

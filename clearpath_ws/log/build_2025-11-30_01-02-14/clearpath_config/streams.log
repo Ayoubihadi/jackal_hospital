@@ -1,0 +1,409 @@
+[1.661s] Invoking command in '/home/hayoubi23/clearpath_ws/src/clearpath_config': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/clearpath_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/clearpath_config build --build-base /home/hayoubi23/clearpath_ws/build/clearpath_config/build install --record /home/hayoubi23/clearpath_ws/build/clearpath_config/install.log --single-version-externally-managed install_data
+[2.128s] running egg_info
+[2.128s] creating ../../build/clearpath_config/clearpath_config.egg-info
+[2.162s] writing ../../build/clearpath_config/clearpath_config.egg-info/PKG-INFO
+[2.162s] writing dependency_links to ../../build/clearpath_config/clearpath_config.egg-info/dependency_links.txt
+[2.162s] writing requirements to ../../build/clearpath_config/clearpath_config.egg-info/requires.txt
+[2.162s] writing top-level names to ../../build/clearpath_config/clearpath_config.egg-info/top_level.txt
+[2.163s] writing manifest file '../../build/clearpath_config/clearpath_config.egg-info/SOURCES.txt'
+[2.210s] reading manifest file '../../build/clearpath_config/clearpath_config.egg-info/SOURCES.txt'
+[2.210s] adding license file 'LICENSE'
+[2.211s] writing manifest file '../../build/clearpath_config/clearpath_config.egg-info/SOURCES.txt'
+[2.211s] running build
+[2.211s] running build_py
+[2.211s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build
+[2.212s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib
+[2.212s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config
+[2.212s] copying clearpath_config/clearpath_config.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config
+[2.212s] copying clearpath_config/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config
+[2.212s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common
+[2.212s] copying clearpath_config/common/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common
+[2.213s] copying clearpath_config/common/ros.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common
+[2.213s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.213s] copying clearpath_config/common/types/list.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.214s] copying clearpath_config/common/types/serial_number.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.214s] copying clearpath_config/common/types/username.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.214s] copying clearpath_config/common/types/platform.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.215s] copying clearpath_config/common/types/rmw_implementation.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.215s] copying clearpath_config/common/types/file.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.216s] copying clearpath_config/common/types/accessory.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.216s] copying clearpath_config/common/types/ip.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.216s] copying clearpath_config/common/types/namespace.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.216s] copying clearpath_config/common/types/port.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.217s] copying clearpath_config/common/types/exception.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.217s] copying clearpath_config/common/types/discovery.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.217s] copying clearpath_config/common/types/config.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.218s] copying clearpath_config/common/types/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.218s] copying clearpath_config/common/types/domain_id.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.218s] copying clearpath_config/common/types/package_path.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.218s] copying clearpath_config/common/types/hostname.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types
+[2.218s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/utils
+[2.218s] copying clearpath_config/common/utils/dictionary.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/utils
+[2.219s] copying clearpath_config/common/utils/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/utils
+[2.219s] copying clearpath_config/common/utils/yaml.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/utils
+[2.219s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links
+[2.219s] copying clearpath_config/links/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links
+[2.220s] copying clearpath_config/links/links.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links
+[2.220s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types
+[2.220s] copying clearpath_config/links/types/link.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types
+[2.221s] copying clearpath_config/links/types/mesh.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types
+[2.221s] copying clearpath_config/links/types/frame.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types
+[2.221s] copying clearpath_config/links/types/box.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types
+[2.221s] copying clearpath_config/links/types/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types
+[2.221s] copying clearpath_config/links/types/cylinder.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types
+[2.221s] copying clearpath_config/links/types/sphere.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types
+[2.222s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators
+[2.222s] copying clearpath_config/manipulators/manipulators.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators
+[2.222s] copying clearpath_config/manipulators/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators
+[2.222s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types
+[2.222s] copying clearpath_config/manipulators/types/grippers.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types
+[2.223s] copying clearpath_config/manipulators/types/lifts.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types
+[2.223s] copying clearpath_config/manipulators/types/arms.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types
+[2.223s] copying clearpath_config/manipulators/types/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types
+[2.223s] copying clearpath_config/manipulators/types/manipulator.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types
+[2.223s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts
+[2.223s] copying clearpath_config/mounts/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts
+[2.223s] copying clearpath_config/mounts/mounts.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts
+[2.224s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types
+[2.224s] copying clearpath_config/mounts/types/fath_pivot.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types
+[2.224s] copying clearpath_config/mounts/types/sick.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types
+[2.224s] copying clearpath_config/mounts/types/post.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types
+[2.224s] copying clearpath_config/mounts/types/flir_ptu.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types
+[2.225s] copying clearpath_config/mounts/types/mount.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types
+[2.225s] copying clearpath_config/mounts/types/pacs.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types
+[2.225s] copying clearpath_config/mounts/types/disk.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types
+[2.225s] copying clearpath_config/mounts/types/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types
+[2.225s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform
+[2.225s] copying clearpath_config/platform/drivetrain.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform
+[2.226s] copying clearpath_config/platform/platform.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform
+[2.226s] copying clearpath_config/platform/battery.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform
+[2.226s] copying clearpath_config/platform/can.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform
+[2.226s] copying clearpath_config/platform/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform
+[2.226s] copying clearpath_config/platform/wireless.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform
+[2.226s] copying clearpath_config/platform/extras.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform
+[2.226s] copying clearpath_config/platform/launch.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform
+[2.227s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.227s] copying clearpath_config/platform/attachments/a300.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.227s] copying clearpath_config/platform/attachments/do150.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.227s] copying clearpath_config/platform/attachments/mux.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.227s] copying clearpath_config/platform/attachments/dd100.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.227s] copying clearpath_config/platform/attachments/a200.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.227s] copying clearpath_config/platform/attachments/dd150.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.227s] copying clearpath_config/platform/attachments/j100.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.228s] copying clearpath_config/platform/attachments/config.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.228s] copying clearpath_config/platform/attachments/r100.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.228s] copying clearpath_config/platform/attachments/w200.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.228s] copying clearpath_config/platform/attachments/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.228s] copying clearpath_config/platform/attachments/generic.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.228s] copying clearpath_config/platform/attachments/do100.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments
+[2.228s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/types
+[2.228s] copying clearpath_config/platform/types/attachment.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/types
+[2.228s] copying clearpath_config/platform/types/bumper.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/types
+[2.229s] copying clearpath_config/platform/types/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/types
+[2.229s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors
+[2.229s] copying clearpath_config/sensors/sensors.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors
+[2.229s] copying clearpath_config/sensors/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors
+[2.229s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types
+[2.229s] copying clearpath_config/sensors/types/lidars_2d.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types
+[2.229s] copying clearpath_config/sensors/types/ins.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types
+[2.229s] copying clearpath_config/sensors/types/gps.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types
+[2.229s] copying clearpath_config/sensors/types/lidars_3d.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types
+[2.230s] copying clearpath_config/sensors/types/charger.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types
+[2.231s] copying clearpath_config/sensors/types/sensor.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types
+[2.231s] copying clearpath_config/sensors/types/cameras.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types
+[2.231s] copying clearpath_config/sensors/types/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types
+[2.231s] copying clearpath_config/sensors/types/imu.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types
+[2.231s] creating /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system
+[2.231s] copying clearpath_config/system/system.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system
+[2.231s] copying clearpath_config/system/hosts.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system
+[2.231s] copying clearpath_config/system/middleware.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system
+[2.231s] copying clearpath_config/system/bash.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system
+[2.232s] copying clearpath_config/system/__init__.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system
+[2.232s] copying clearpath_config/system/servers.py -> /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system
+[2.232s] running install
+[2.233s] running install_lib
+[2.256s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config
+[2.256s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform
+[2.256s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/types
+[2.256s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/types/attachment.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/types
+[2.256s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/types/bumper.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/types
+[2.257s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/types/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/types
+[2.257s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/drivetrain.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform
+[2.257s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/platform.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform
+[2.257s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/battery.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform
+[2.257s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/can.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform
+[2.257s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform
+[2.257s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/wireless.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform
+[2.258s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/extras.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform
+[2.258s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/launch.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform
+[2.258s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.258s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/a300.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.258s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/do150.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.258s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/mux.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.258s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/dd100.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.259s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/a200.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.259s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/dd150.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.259s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/j100.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.259s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/config.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.259s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/r100.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.259s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/w200.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.259s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.260s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/generic.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.260s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/platform/attachments/do100.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments
+[2.260s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/clearpath_config.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config
+[2.260s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts
+[2.260s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types
+[2.260s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types/fath_pivot.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types
+[2.260s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types/sick.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types
+[2.260s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types/post.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types
+[2.261s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types/flir_ptu.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types
+[2.261s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types/mount.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types
+[2.261s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types/pacs.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types
+[2.261s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types/disk.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types
+[2.261s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/types/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types
+[2.261s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts
+[2.261s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/mounts/mounts.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts
+[2.261s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors
+[2.262s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/sensors.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors
+[2.262s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types
+[2.262s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types/lidars_2d.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types
+[2.262s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types/ins.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types
+[2.262s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types/gps.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types
+[2.262s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types/lidars_3d.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types
+[2.262s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types/charger.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types
+[2.263s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types/sensor.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types
+[2.263s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types/cameras.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types
+[2.263s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types
+[2.263s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/types/imu.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types
+[2.263s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/sensors/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors
+[2.263s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links
+[2.263s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types
+[2.263s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types/link.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types
+[2.264s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types/mesh.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types
+[2.264s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types/frame.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types
+[2.264s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types/box.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types
+[2.264s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types
+[2.264s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types/cylinder.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types
+[2.264s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/types/sphere.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types
+[2.264s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links
+[2.265s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/links/links.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links
+[2.265s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators
+[2.265s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types
+[2.265s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types/grippers.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types
+[2.265s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types/lifts.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types
+[2.265s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types/arms.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types
+[2.265s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types
+[2.265s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/types/manipulator.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types
+[2.266s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/manipulators.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators
+[2.266s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/manipulators/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators
+[2.266s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config
+[2.266s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system
+[2.266s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system/system.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system
+[2.266s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system/hosts.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system
+[2.266s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system/middleware.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system
+[2.267s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system/bash.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system
+[2.267s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system
+[2.267s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/system/servers.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system
+[2.267s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common
+[2.267s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.267s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/list.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.267s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/serial_number.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.267s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/username.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.268s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/platform.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.268s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/rmw_implementation.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.268s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/file.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.268s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/accessory.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.268s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/ip.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.268s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/namespace.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.268s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/port.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.268s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/exception.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.269s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/discovery.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.269s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/config.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.269s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.269s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/domain_id.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.269s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/package_path.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.269s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/types/hostname.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types
+[2.269s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common
+[2.269s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/utils
+[2.270s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/utils/dictionary.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/utils
+[2.270s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/utils/__init__.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/utils
+[2.270s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/utils/yaml.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/utils
+[2.270s] copying /home/hayoubi23/clearpath_ws/build/clearpath_config/build/lib/clearpath_config/common/ros.py -> /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common
+[2.270s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/types/attachment.py to attachment.cpython-312.pyc
+[2.270s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/types/bumper.py to bumper.cpython-312.pyc
+[2.270s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/types/__init__.py to __init__.cpython-312.pyc
+[2.270s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/drivetrain.py to drivetrain.cpython-312.pyc
+[2.272s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/platform.py to platform.cpython-312.pyc
+[2.274s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/battery.py to battery.cpython-312.pyc
+[2.275s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/can.py to can.cpython-312.pyc
+[2.278s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/__init__.py to __init__.cpython-312.pyc
+[2.278s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/wireless.py to wireless.cpython-312.pyc
+[2.279s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/extras.py to extras.cpython-312.pyc
+[2.281s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/launch.py to launch.cpython-312.pyc
+[2.282s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/a300.py to a300.cpython-312.pyc
+[2.283s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/do150.py to do150.cpython-312.pyc
+[2.283s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/mux.py to mux.cpython-312.pyc
+[2.284s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/dd100.py to dd100.cpython-312.pyc
+[2.285s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/a200.py to a200.cpython-312.pyc
+[2.285s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/dd150.py to dd150.cpython-312.pyc
+[2.286s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/j100.py to j100.cpython-312.pyc
+[2.286s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/config.py to config.cpython-312.pyc
+[2.287s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/r100.py to r100.cpython-312.pyc
+[2.288s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/w200.py to w200.cpython-312.pyc
+[2.289s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/__init__.py to __init__.cpython-312.pyc
+[2.289s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/generic.py to generic.cpython-312.pyc
+[2.289s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/platform/attachments/do100.py to do100.cpython-312.pyc
+[2.290s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/clearpath_config.py to clearpath_config.cpython-312.pyc
+[2.291s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types/fath_pivot.py to fath_pivot.cpython-312.pyc
+[2.291s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types/sick.py to sick.cpython-312.pyc
+[2.292s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types/post.py to post.cpython-312.pyc
+[2.293s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types/flir_ptu.py to flir_ptu.cpython-312.pyc
+[2.294s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types/mount.py to mount.cpython-312.pyc
+[2.294s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types/pacs.py to pacs.cpython-312.pyc
+[2.295s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types/disk.py to disk.cpython-312.pyc
+[2.296s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/types/__init__.py to __init__.cpython-312.pyc
+[2.296s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/__init__.py to __init__.cpython-312.pyc
+[2.296s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/mounts/mounts.py to mounts.cpython-312.pyc
+[2.298s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/sensors.py to sensors.cpython-312.pyc
+[2.304s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types/lidars_2d.py to lidars_2d.cpython-312.pyc
+[2.306s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types/ins.py to ins.cpython-312.pyc
+[2.307s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types/gps.py to gps.cpython-312.pyc
+[2.310s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types/lidars_3d.py to lidars_3d.cpython-312.pyc
+[2.312s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types/charger.py to charger.cpython-312.pyc
+[2.312s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types/sensor.py to sensor.cpython-312.pyc
+[2.314s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types/cameras.py to cameras.cpython-312.pyc
+[2.322s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types/__init__.py to __init__.cpython-312.pyc
+[2.322s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/types/imu.py to imu.cpython-312.pyc
+[2.325s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/sensors/__init__.py to __init__.cpython-312.pyc
+[2.325s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types/link.py to link.cpython-312.pyc
+[2.326s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types/mesh.py to mesh.cpython-312.pyc
+[2.326s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types/frame.py to frame.cpython-312.pyc
+[2.327s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types/box.py to box.cpython-312.pyc
+[2.327s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types/__init__.py to __init__.cpython-312.pyc
+[2.328s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types/cylinder.py to cylinder.cpython-312.pyc
+[2.328s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/types/sphere.py to sphere.cpython-312.pyc
+[2.329s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/__init__.py to __init__.cpython-312.pyc
+[2.329s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/links/links.py to links.cpython-312.pyc
+[2.332s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types/grippers.py to grippers.cpython-312.pyc
+[2.333s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types/lifts.py to lifts.cpython-312.pyc
+[2.333s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types/arms.py to arms.cpython-312.pyc
+[2.336s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types/__init__.py to __init__.cpython-312.pyc
+[2.336s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/types/manipulator.py to manipulator.cpython-312.pyc
+[2.337s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/manipulators.py to manipulators.cpython-312.pyc
+[2.339s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/manipulators/__init__.py to __init__.cpython-312.pyc
+[2.339s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/__init__.py to __init__.cpython-312.pyc
+[2.339s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system/system.py to system.cpython-312.pyc
+[2.341s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system/hosts.py to hosts.cpython-312.pyc
+[2.342s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system/middleware.py to middleware.cpython-312.pyc
+[2.344s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system/bash.py to bash.cpython-312.pyc
+[2.344s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system/__init__.py to __init__.cpython-312.pyc
+[2.345s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/system/servers.py to servers.cpython-312.pyc
+[2.346s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/list.py to list.cpython-312.pyc
+[2.347s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/serial_number.py to serial_number.cpython-312.pyc
+[2.348s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/username.py to username.cpython-312.pyc
+[2.349s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/platform.py to platform.cpython-312.pyc
+[2.349s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/rmw_implementation.py to rmw_implementation.cpython-312.pyc
+[2.350s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/file.py to file.cpython-312.pyc
+[2.350s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/accessory.py to accessory.cpython-312.pyc
+[2.352s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/ip.py to ip.cpython-312.pyc
+[2.352s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/namespace.py to namespace.cpython-312.pyc
+[2.353s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/port.py to port.cpython-312.pyc
+[2.353s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/exception.py to exception.cpython-312.pyc
+[2.354s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/discovery.py to discovery.cpython-312.pyc
+[2.354s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/config.py to config.cpython-312.pyc
+[2.355s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/__init__.py to __init__.cpython-312.pyc
+[2.355s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/domain_id.py to domain_id.cpython-312.pyc
+[2.356s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/package_path.py to package_path.cpython-312.pyc
+[2.356s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/types/hostname.py to hostname.cpython-312.pyc
+[2.357s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/__init__.py to __init__.cpython-312.pyc
+[2.357s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/utils/dictionary.py to dictionary.cpython-312.pyc
+[2.358s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/utils/__init__.py to __init__.cpython-312.pyc
+[2.359s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/utils/yaml.py to yaml.cpython-312.pyc
+[2.359s] byte-compiling /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config/common/ros.py to ros.cpython-312.pyc
+[2.359s] running install_data
+[2.360s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/share/ament_index
+[2.360s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/share/ament_index/resource_index
+[2.360s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/share/ament_index/resource_index/packages
+[2.360s] copying resource/clearpath_config -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/ament_index/resource_index/packages
+[2.360s] copying package.xml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config
+[2.360s] creating /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.360s] copying clearpath_config/sample/dd150/dd150_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.370s] copying clearpath_config/sample/dd150/dd150_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.370s] copying clearpath_config/sample/dd150/dd150_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.370s] copying clearpath_config/sample/dd150/dd150_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.371s] copying clearpath_config/sample/do150/do150_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.371s] copying clearpath_config/sample/do150/do150_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.371s] copying clearpath_config/sample/do150/do150_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.371s] copying clearpath_config/sample/do150/do150_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.372s] copying clearpath_config/sample/sensors/stereolabs_zed.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.372s] copying clearpath_config/sample/sensors/axis_camera.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.372s] copying clearpath_config/sample/sensors/phidgets_spatial.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.372s] copying clearpath_config/sample/sensors/hokuyo_ust.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.372s] copying clearpath_config/sample/sensors/intel_realsense.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.373s] copying clearpath_config/sample/sensors/velodyne_lidar.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.373s] copying clearpath_config/sample/sensors/luxonis_oakd.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.373s] copying clearpath_config/sample/sensors/sick_lms1xx.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.373s] copying clearpath_config/sample/sensors/garmin_18x.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.374s] copying clearpath_config/sample/sensors/ouster_os1.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.374s] copying clearpath_config/sample/sensors/microstrain_gq7.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.374s] copying clearpath_config/sample/sensors/novatel_smart7.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.374s] copying clearpath_config/sample/sensors/fixposition_xvn.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.374s] copying clearpath_config/sample/sensors/swiftnav_duro.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.375s] copying clearpath_config/sample/sensors/chrobotics_um6.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.375s] copying clearpath_config/sample/sensors/flir_blackfly.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.375s] copying clearpath_config/sample/sensors/novatel_smart6.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.375s] copying clearpath_config/sample/sensors/microstrain_imu.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.375s] copying clearpath_config/sample/sensors/redshift_um7.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.375s] copying clearpath_config/sample/sensors/seyond_lidar.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.376s] copying clearpath_config/sample/manipulators/grippers/robotiq_2f_85.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.376s] copying clearpath_config/sample/manipulators/grippers/robotiq_2f_140.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.376s] copying clearpath_config/sample/manipulators/grippers/kinova_2f_lite.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.376s] copying clearpath_config/sample/manipulators/arms/kinova_gen3_lite.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.377s] copying clearpath_config/sample/manipulators/arms/kinova_gen3_7dof.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.377s] copying clearpath_config/sample/manipulators/arms/kinova_gen3_6dof.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.377s] copying clearpath_config/sample/manipulators/arms/universal_robots.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.377s] copying clearpath_config/sample/a300/a300_amp.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.377s] copying clearpath_config/sample/a300/a300_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.378s] copying clearpath_config/sample/a300/a300_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.378s] copying clearpath_config/sample/a300/a300_omni.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.378s] copying clearpath_config/sample/a300/a300_fwd.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.378s] copying clearpath_config/sample/a300/a300_observer.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.378s] copying clearpath_config/sample/a300/a300_rwd.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.379s] copying clearpath_config/sample/a300/a300_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.379s] copying clearpath_config/sample/w200/w200_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.379s] copying clearpath_config/sample/w200/w200_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.379s] copying clearpath_config/sample/w200/w200_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.380s] copying clearpath_config/sample/w200/w200_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.380s] copying clearpath_config/sample/do100/do100_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.380s] copying clearpath_config/sample/do100/do100_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.380s] copying clearpath_config/sample/do100/do100_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.380s] copying clearpath_config/sample/do100/do100_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.380s] copying clearpath_config/sample/dd100/dd100_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.381s] copying clearpath_config/sample/dd100/dd100_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.381s] copying clearpath_config/sample/dd100/dd100_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.381s] copying clearpath_config/sample/dd100/dd100_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.381s] copying clearpath_config/sample/j100/j100_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.382s] copying clearpath_config/sample/j100/j100_microstrain_gq7.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.382s] copying clearpath_config/sample/j100/j100_sample.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.382s] copying clearpath_config/sample/j100/j100_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.382s] copying clearpath_config/sample/j100/j100_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.382s] copying clearpath_config/sample/j100/j100_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.383s] copying clearpath_config/sample/a200/a200_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.383s] copying clearpath_config/sample/a200/a200_observer.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.383s] copying clearpath_config/sample/a200/a200_sample.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.383s] copying clearpath_config/sample/a200/a200_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.383s] copying clearpath_config/sample/a200/a200_velodyne.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.384s] copying clearpath_config/sample/a200/a200_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.384s] copying clearpath_config/sample/middleware/fastrtps_simple.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.384s] copying clearpath_config/sample/middleware/zenoh.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.384s] copying clearpath_config/sample/middleware/fastrtps_server.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.384s] copying clearpath_config/sample/middleware/fastrtps_simple_w_peers.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.384s] copying clearpath_config/sample/r100/r100_dual_laser.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.385s] copying clearpath_config/sample/r100/r100_default.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.385s] copying clearpath_config/sample/r100/r100_outline.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.385s] copying clearpath_config/sample/r100/r100_dual_laser_hokuyo.yaml -> /home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/sample
+[2.385s] running install_egg_info
+[2.409s] Copying ../../build/clearpath_config/clearpath_config.egg-info to /home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath_config-2.8.1-py3.12.egg-info
+[2.410s] running install_scripts
+[2.554s] writing list of installed files to '/home/hayoubi23/clearpath_ws/build/clearpath_config/install.log'
+[2.581s] Invoked command in '/home/hayoubi23/clearpath_ws/src/clearpath_config' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hayoubi23/clearpath_ws/build/clearpath_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hayoubi23/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/clearpath_config build --build-base /home/hayoubi23/clearpath_ws/build/clearpath_config/build install --record /home/hayoubi23/clearpath_ws/build/clearpath_config/install.log --single-version-externally-managed install_data

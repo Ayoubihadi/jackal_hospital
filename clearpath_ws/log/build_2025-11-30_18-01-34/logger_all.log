@@ -1,0 +1,993 @@
+[0.103s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.104s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x77ee1276d2b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x77ee1276cfe0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x77ee1276cfe0>>, mixin_verb=('build',))
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.135s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.135s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hayoubi23/clearpath_ws'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extension 'ignore'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extension 'ignore_ament_install'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extensions ['colcon_pkg']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extension 'colcon_pkg'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extensions ['colcon_meta']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extension 'colcon_meta'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extensions ['ros']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extension 'ros'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extensions ['cmake', 'python']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extension 'cmake'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extension 'python'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extensions ['python_setup_py']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros) by extension 'python_setup_py'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros/apriltag_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros/apriltag_ros) by extension 'ignore'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros/apriltag_ros) by extension 'ignore_ament_install'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros/apriltag_ros) by extensions ['colcon_pkg']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros/apriltag_ros) by extension 'colcon_pkg'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros/apriltag_ros) by extensions ['colcon_meta']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros/apriltag_ros) by extension 'colcon_meta'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros/apriltag_ros) by extensions ['ros']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/apriltag_ros/apriltag_ros) by extension 'ros'
+[0.160s] DEBUG:colcon.colcon_core.package_identification:Package 'src/apriltag_ros/apriltag_ros' with type 'ros.catkin' and name 'apriltag_ros'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extension 'ros'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extensions ['cmake', 'python']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extension 'cmake'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extension 'python'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extensions ['python_setup_py']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common) by extension 'python_setup_py'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_bt_joy) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_bt_joy) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_bt_joy) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_bt_joy) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_bt_joy) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_bt_joy) by extensions ['colcon_meta']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_bt_joy) by extension 'colcon_meta'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_bt_joy) by extensions ['ros']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_bt_joy) by extension 'ros'
+[0.161s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_bt_joy' with type 'ros.ament_python' and name 'clearpath_bt_joy'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_common) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_common) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_common) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_common) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_common) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_common) by extensions ['colcon_meta']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_common) by extension 'colcon_meta'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_common) by extensions ['ros']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_common) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_common' with type 'ros.ament_cmake' and name 'clearpath_common'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_control) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_control) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_control) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_control) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_control) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_control) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_control) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_control) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_control) by extension 'ros'
+[0.163s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_control' with type 'ros.ament_cmake' and name 'clearpath_control'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_customization) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_customization) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_customization) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_customization) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_customization) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_customization) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_customization) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_customization) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_customization) by extension 'ros'
+[0.163s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_customization' with type 'ros.ament_cmake' and name 'clearpath_customization'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_description) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_description) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_description) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_description) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_description) by extension 'colcon_pkg'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_description) by extensions ['colcon_meta']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_description) by extension 'colcon_meta'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_description) by extensions ['ros']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_description) by extension 'ros'
+[0.164s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_description' with type 'ros.ament_cmake' and name 'clearpath_description'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_diagnostics) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_diagnostics) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_diagnostics) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_diagnostics) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_diagnostics) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_diagnostics) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_diagnostics) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_diagnostics) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_diagnostics) by extension 'ros'
+[0.165s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_diagnostics' with type 'ros.ament_cmake' and name 'clearpath_diagnostics'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_generator_common) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_generator_common) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_generator_common) by extension 'ignore_ament_install'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_generator_common) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_generator_common) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_generator_common) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_generator_common) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_generator_common) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_generator_common) by extension 'ros'
+[0.166s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_generator_common' with type 'ros.ament_cmake' and name 'clearpath_generator_common'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators) by extensions ['ignore', 'ignore_ament_install']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators) by extension 'ignore'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators) by extension 'ignore_ament_install'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators) by extensions ['colcon_pkg']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators) by extension 'ros'
+[0.167s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_manipulators' with type 'ros.ament_cmake' and name 'clearpath_manipulators'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators_description) by extensions ['ignore', 'ignore_ament_install']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators_description) by extension 'ignore'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators_description) by extension 'ignore_ament_install'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators_description) by extensions ['colcon_pkg']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators_description) by extension 'colcon_pkg'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators_description) by extensions ['colcon_meta']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators_description) by extension 'colcon_meta'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators_description) by extensions ['ros']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_manipulators_description) by extension 'ros'
+[0.168s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_manipulators_description' with type 'ros.ament_cmake' and name 'clearpath_manipulators_description'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_mounts_description) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_mounts_description) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_mounts_description) by extension 'ignore_ament_install'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_mounts_description) by extensions ['colcon_pkg']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_mounts_description) by extension 'colcon_pkg'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_mounts_description) by extensions ['colcon_meta']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_mounts_description) by extension 'colcon_meta'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_mounts_description) by extensions ['ros']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_mounts_description) by extension 'ros'
+[0.168s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_mounts_description' with type 'ros.ament_cmake' and name 'clearpath_mounts_description'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_platform_description) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_platform_description) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_platform_description) by extension 'ignore_ament_install'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_platform_description) by extensions ['colcon_pkg']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_platform_description) by extension 'colcon_pkg'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_platform_description) by extensions ['colcon_meta']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_platform_description) by extension 'colcon_meta'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_platform_description) by extensions ['ros']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_platform_description) by extension 'ros'
+[0.169s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_platform_description' with type 'ros.ament_cmake' and name 'clearpath_platform_description'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_sensors_description) by extensions ['ignore', 'ignore_ament_install']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_sensors_description) by extension 'ignore'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_sensors_description) by extension 'ignore_ament_install'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_sensors_description) by extensions ['colcon_pkg']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_sensors_description) by extension 'colcon_pkg'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_sensors_description) by extensions ['colcon_meta']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_sensors_description) by extension 'colcon_meta'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_sensors_description) by extensions ['ros']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_common/clearpath_sensors_description) by extension 'ros'
+[0.170s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_common/clearpath_sensors_description' with type 'ros.ament_cmake' and name 'clearpath_sensors_description'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_config) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_config) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_config) by extension 'ignore_ament_install'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_config) by extensions ['colcon_pkg']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_config) by extension 'colcon_pkg'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_config) by extensions ['colcon_meta']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_config) by extension 'colcon_meta'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_config) by extensions ['ros']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_config) by extension 'ros'
+[0.171s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_config' with type 'ros.ament_python' and name 'clearpath_config'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extension 'ignore_ament_install'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extensions ['colcon_pkg']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extension 'colcon_pkg'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extensions ['colcon_meta']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extension 'colcon_meta'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extensions ['ros']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extension 'ros'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extensions ['cmake', 'python']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extension 'cmake'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extension 'python'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extensions ['python_setup_py']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs) by extension 'python_setup_py'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_motor_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_motor_msgs) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_motor_msgs) by extension 'ignore_ament_install'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_motor_msgs) by extensions ['colcon_pkg']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_motor_msgs) by extension 'colcon_pkg'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_motor_msgs) by extensions ['colcon_meta']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_motor_msgs) by extension 'colcon_meta'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_motor_msgs) by extensions ['ros']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_motor_msgs) by extension 'ros'
+[0.172s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_msgs/clearpath_motor_msgs' with type 'ros.ament_cmake' and name 'clearpath_motor_msgs'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_msgs) by extension 'ignore'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_msgs) by extension 'ignore_ament_install'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_msgs) by extensions ['colcon_pkg']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_msgs) by extension 'colcon_pkg'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_msgs) by extensions ['colcon_meta']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_msgs) by extension 'colcon_meta'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_msgs) by extensions ['ros']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_msgs) by extension 'ros'
+[0.173s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_msgs/clearpath_msgs' with type 'ros.ament_cmake' and name 'clearpath_msgs'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_platform_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_platform_msgs) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_platform_msgs) by extension 'ignore_ament_install'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_platform_msgs) by extensions ['colcon_pkg']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_platform_msgs) by extension 'colcon_pkg'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_platform_msgs) by extensions ['colcon_meta']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_platform_msgs) by extension 'colcon_meta'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_platform_msgs) by extensions ['ros']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_msgs/clearpath_platform_msgs) by extension 'ros'
+[0.174s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_msgs/clearpath_platform_msgs' with type 'ros.ament_cmake' and name 'clearpath_platform_msgs'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extension 'ros'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extensions ['cmake', 'python']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extension 'cmake'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extension 'python'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extensions ['python_setup_py']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator) by extension 'python_setup_py'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_generator_gz) by extensions ['ignore', 'ignore_ament_install']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_generator_gz) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_generator_gz) by extension 'ignore_ament_install'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_generator_gz) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_generator_gz) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_generator_gz) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_generator_gz) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_generator_gz) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_generator_gz) by extension 'ros'
+[0.175s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_simulator/clearpath_generator_gz' with type 'ros.ament_cmake' and name 'clearpath_generator_gz'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_gz) by extensions ['ignore', 'ignore_ament_install']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_gz) by extension 'ignore'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_gz) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_gz) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_gz) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_gz) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_gz) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_gz) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_gz) by extension 'ros'
+[0.176s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_simulator/clearpath_gz' with type 'ros.ament_cmake' and name 'clearpath_gz'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_simulator) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_simulator) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_simulator) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_simulator) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_simulator) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_simulator) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_simulator) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/clearpath_simulator) by extension 'ros'
+[0.177s] DEBUG:colcon.colcon_core.package_identification:Package 'src/clearpath_simulator/clearpath_simulator' with type 'ros.ament_cmake' and name 'clearpath_simulator'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extension 'ignore'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extension 'ignore_ament_install'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extensions ['colcon_pkg']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extension 'colcon_pkg'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extensions ['colcon_meta']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extension 'colcon_meta'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extensions ['ros']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extension 'ros'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extensions ['cmake', 'python']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extension 'cmake'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extension 'python'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extensions ['python_setup_py']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs) by extension 'python_setup_py'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extensions ['ignore', 'ignore_ament_install']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extension 'ignore'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extension 'ignore_ament_install'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extensions ['colcon_pkg']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extension 'colcon_pkg'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extensions ['colcon_meta']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extension 'colcon_meta'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extensions ['ros']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extension 'ros'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extensions ['cmake', 'python']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extension 'cmake'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extension 'python'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extensions ['python_setup_py']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/construction) by extension 'python_setup_py'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extensions ['ignore', 'ignore_ament_install']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extension 'ignore'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extension 'ignore_ament_install'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extensions ['colcon_pkg']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extension 'colcon_pkg'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extensions ['colcon_meta']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extension 'colcon_meta'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extensions ['ros']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extension 'ros'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extensions ['cmake', 'python']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extension 'cmake'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extension 'python'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extensions ['python_setup_py']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/office) by extension 'python_setup_py'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extensions ['ignore', 'ignore_ament_install']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extension 'ignore'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extension 'ignore_ament_install'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extensions ['colcon_pkg']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extension 'colcon_pkg'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extensions ['colcon_meta']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extension 'colcon_meta'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extensions ['ros']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extension 'ros'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extensions ['cmake', 'python']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extension 'cmake'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extension 'python'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extensions ['python_setup_py']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/orchard) by extension 'python_setup_py'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extensions ['ignore', 'ignore_ament_install']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extension 'ignore'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extension 'ignore_ament_install'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extensions ['colcon_pkg']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extension 'colcon_pkg'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extensions ['colcon_meta']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extension 'colcon_meta'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extensions ['ros']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extension 'ros'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extensions ['cmake', 'python']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extension 'cmake'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extension 'python'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extensions ['python_setup_py']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/pipeline) by extension 'python_setup_py'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extensions ['ignore', 'ignore_ament_install']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extension 'ignore'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extension 'ignore_ament_install'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extensions ['colcon_pkg']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extension 'colcon_pkg'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extensions ['colcon_meta']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extension 'colcon_meta'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extensions ['ros']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extension 'ros'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extensions ['cmake', 'python']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extension 'cmake'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extension 'python'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extensions ['python_setup_py']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/solar_farm) by extension 'python_setup_py'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extensions ['ignore', 'ignore_ament_install']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extension 'ignore'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extension 'ignore_ament_install'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extensions ['colcon_pkg']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extension 'colcon_pkg'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extensions ['colcon_meta']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extension 'colcon_meta'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extensions ['ros']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extension 'ros'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extensions ['cmake', 'python']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extension 'cmake'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extension 'python'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extensions ['python_setup_py']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/clearpath_simulator/docs/warehouse) by extension 'python_setup_py'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/hospital_ui) by extensions ['ignore', 'ignore_ament_install']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/hospital_ui) by extension 'ignore'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/hospital_ui) by extension 'ignore_ament_install'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/hospital_ui) by extensions ['colcon_pkg']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/hospital_ui) by extension 'colcon_pkg'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/hospital_ui) by extensions ['colcon_meta']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/hospital_ui) by extension 'colcon_meta'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/hospital_ui) by extensions ['ros']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/hospital_ui) by extension 'ros'
+[0.181s] DEBUG:colcon.colcon_core.package_identification:Package 'src/hospital_ui' with type 'ros.ament_python' and name 'hospital_ui'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/jackal_waypoints) by extensions ['ignore', 'ignore_ament_install']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/jackal_waypoints) by extension 'ignore'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/jackal_waypoints) by extension 'ignore_ament_install'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/jackal_waypoints) by extensions ['colcon_pkg']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/jackal_waypoints) by extension 'colcon_pkg'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/jackal_waypoints) by extensions ['colcon_meta']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/jackal_waypoints) by extension 'colcon_meta'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/jackal_waypoints) by extensions ['ros']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/jackal_waypoints) by extension 'ros'
+[0.182s] DEBUG:colcon.colcon_core.package_identification:Package 'src/jackal_waypoints' with type 'ros.ament_python' and name 'jackal_waypoints'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extensions ['ignore', 'ignore_ament_install']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'ignore'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'ignore_ament_install'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extensions ['colcon_pkg']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'colcon_pkg'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extensions ['colcon_meta']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'colcon_meta'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extensions ['ros']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'ros'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extensions ['cmake', 'python']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'cmake'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'python'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extensions ['python_setup_py']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking) by extension 'python_setup_py'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extension 'ignore'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extension 'ignore_ament_install'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extensions ['colcon_pkg']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extension 'colcon_pkg'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extensions ['colcon_meta']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extension 'colcon_meta'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extensions ['ros']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extension 'ros'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extensions ['cmake', 'python']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extension 'cmake'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extension 'python'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extensions ['python_setup_py']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/docs) by extension 'python_setup_py'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking) by extensions ['ignore', 'ignore_ament_install']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking) by extension 'ignore'
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking) by extension 'ignore_ament_install'
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking) by extensions ['colcon_pkg']
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking) by extension 'colcon_pkg'
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking) by extensions ['colcon_meta']
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking) by extension 'colcon_meta'
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking) by extensions ['ros']
+[0.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking) by extension 'ros'
+[0.185s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking/opennav_docking' with type 'ros.ament_cmake' and name 'opennav_docking'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_bt) by extensions ['ignore', 'ignore_ament_install']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_bt) by extension 'ignore'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_bt) by extension 'ignore_ament_install'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_bt) by extensions ['colcon_pkg']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_bt) by extension 'colcon_pkg'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_bt) by extensions ['colcon_meta']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_bt) by extension 'colcon_meta'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_bt) by extensions ['ros']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_bt) by extension 'ros'
+[0.186s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking/opennav_docking_bt' with type 'ros.ament_cmake' and name 'opennav_docking_bt'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_core) by extensions ['ignore', 'ignore_ament_install']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_core) by extension 'ignore'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_core) by extension 'ignore_ament_install'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_core) by extensions ['colcon_pkg']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_core) by extension 'colcon_pkg'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_core) by extensions ['colcon_meta']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_core) by extension 'colcon_meta'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_core) by extensions ['ros']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_core) by extension 'ros'
+[0.187s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking/opennav_docking_core' with type 'ros.ament_cmake' and name 'opennav_docking_core'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_msgs) by extension 'ignore'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_msgs) by extension 'ignore_ament_install'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_msgs) by extensions ['colcon_pkg']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_msgs) by extension 'colcon_pkg'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_msgs) by extensions ['colcon_meta']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_msgs) by extension 'colcon_meta'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_msgs) by extensions ['ros']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_docking_msgs) by extension 'ros'
+[0.188s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking/opennav_docking_msgs' with type 'ros.ament_cmake' and name 'opennav_docking_msgs'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following) by extensions ['ignore', 'ignore_ament_install']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following) by extension 'ignore'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following) by extension 'ignore_ament_install'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following) by extensions ['colcon_pkg']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following) by extension 'colcon_pkg'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following) by extensions ['colcon_meta']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following) by extension 'colcon_meta'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following) by extensions ['ros']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following) by extension 'ros'
+[0.190s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking/opennav_following' with type 'ros.ament_cmake' and name 'opennav_following'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_bt) by extensions ['ignore', 'ignore_ament_install']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_bt) by extension 'ignore'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_bt) by extension 'ignore_ament_install'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_bt) by extensions ['colcon_pkg']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_bt) by extension 'colcon_pkg'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_bt) by extensions ['colcon_meta']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_bt) by extension 'colcon_meta'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_bt) by extensions ['ros']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_bt) by extension 'ros'
+[0.191s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking/opennav_following_bt' with type 'ros.ament_cmake' and name 'opennav_following_bt'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_demo) by extension 'ignore'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_demo) by extension 'ignore_ament_install'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_demo) by extensions ['colcon_pkg']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_demo) by extension 'colcon_pkg'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_demo) by extensions ['colcon_meta']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_demo) by extension 'colcon_meta'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_demo) by extensions ['ros']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_demo) by extension 'ros'
+[0.192s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking/opennav_following_demo' with type 'ros.ament_cmake' and name 'opennav_following_demo'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_msgs) by extension 'ignore'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_msgs) by extension 'ignore_ament_install'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_msgs) by extensions ['colcon_pkg']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_msgs) by extension 'colcon_pkg'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_msgs) by extensions ['colcon_meta']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_msgs) by extension 'colcon_meta'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_msgs) by extensions ['ros']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_docking/opennav_following_msgs) by extension 'ros'
+[0.193s] DEBUG:colcon.colcon_core.package_identification:Package 'src/opennav_docking/opennav_following_msgs' with type 'ros.ament_cmake' and name 'opennav_following_msgs'
+[0.193s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.193s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.193s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.193s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.193s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.209s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_description depends on clearpath_sensors_description which has version 2.8.2 which satisfies to be greater than or equal to 2.5.0
+[0.209s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_description depends on clearpath_manipulators_description which has version 2.8.2 which satisfies to be greater than or equal to 2.5.0
+[0.209s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_description depends on clearpath_mounts_description which has version 2.8.2 which satisfies to be greater than or equal to 2.5.0
+[0.209s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_description depends on clearpath_platform_description which has version 2.8.2 which satisfies to be greater than or equal to 2.5.0
+[0.209s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_manipulators depends on clearpath_manipulators_description which has version 2.8.2 which satisfies to be greater than or equal to 2.5.0
+[0.210s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_common depends on clearpath_generator_common which has version 2.8.2 which satisfies to be greater than or equal to 2.5.0
+[0.210s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_common depends on clearpath_control which has version 2.8.2 which satisfies to be greater than or equal to 2.5.0
+[0.210s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_common depends on clearpath_description which has version 2.8.2 which satisfies to be greater than or equal to 2.5.0
+[0.210s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_generator_common depends on clearpath_config which has version 2.8.1 which satisfies to be greater than or equal to 2.8.0
+[0.210s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_generator_common depends on clearpath_manipulators which has version 2.8.2 which satisfies to be greater than or equal to 2.8.0
+[0.210s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_generator_common depends on clearpath_diagnostics which has version 2.8.2 which satisfies to be greater than or equal to 2.8.0
+[0.210s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_generator_common depends on clearpath_control which has version 2.8.2 which satisfies to be greater than or equal to 2.8.0
+[0.210s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_generator_common depends on clearpath_description which has version 2.8.2 which satisfies to be greater than or equal to 2.8.0
+[0.210s] DEBUG:colcon.colcon_core.package_augmentation.check_dependency_constraint:clearpath_diagnostics depends on clearpath_platform_msgs which has version 2.7.0 which satisfies to be greater than or equal to 2.4.0
+[0.215s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.215s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.217s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 21 installed packages in /home/hayoubi23/clearpath_ws/install
+[0.219s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 466 installed packages in /opt/ros/jazzy
+[0.220s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.282s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'opennav_docking' is in: /opt/ros/jazzy
+	'opennav_docking_bt' is in: /opt/ros/jazzy
+	'clearpath_config' is in: /home/hayoubi23/clearpath_ws/install/clearpath_config, /opt/ros/jazzy
+	'clearpath_platform_msgs' is in: /home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs, /opt/ros/jazzy
+	'clearpath_generator_common' is in: /home/hayoubi23/clearpath_ws/install/clearpath_generator_common, /opt/ros/jazzy
+	'clearpath_platform_description' is in: /home/hayoubi23/clearpath_ws/install/clearpath_platform_description, /opt/ros/jazzy
+	'opennav_docking_core' is in: /opt/ros/jazzy
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding clearpath_config clearpath_generator_common clearpath_platform_description clearpath_platform_msgs opennav_docking opennav_docking_bt opennav_docking_core
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'apriltag_ros' build argument 'cmake_args' from command line to 'None'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'apriltag_ros' build argument 'cmake_target' from command line to 'None'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'apriltag_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'apriltag_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'apriltag_ros' build argument 'cmake_clean_first' from command line to 'False'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'apriltag_ros' build argument 'cmake_force_configure' from command line to 'False'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'apriltag_ros' build argument 'ament_cmake_args' from command line to 'None'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'apriltag_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[0.283s] Level 5:colcon.colcon_core.verb:set package 'apriltag_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.283s] DEBUG:colcon.colcon_core.verb:Building package 'apriltag_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/apriltag_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/apriltag_ros', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/apriltag_ros/apriltag_ros', 'symlink_install': True, 'test_result_base': None}
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_bt_joy' build argument 'cmake_args' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_bt_joy' build argument 'cmake_target' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_bt_joy' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_bt_joy' build argument 'cmake_clean_cache' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_bt_joy' build argument 'cmake_clean_first' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_bt_joy' build argument 'cmake_force_configure' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_bt_joy' build argument 'ament_cmake_args' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_bt_joy' build argument 'catkin_cmake_args' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_bt_joy' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.284s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_bt_joy' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_bt_joy', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_bt_joy', 'symlink_install': True, 'test_result_base': None}
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_config' build argument 'cmake_args' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_config' build argument 'cmake_target' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.284s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_config', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_config', 'symlink_install': True, 'test_result_base': None}
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_customization' build argument 'cmake_args' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_customization' build argument 'cmake_target' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_customization' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_customization' build argument 'cmake_clean_cache' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_customization' build argument 'cmake_clean_first' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_customization' build argument 'cmake_force_configure' from command line to 'False'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_customization' build argument 'ament_cmake_args' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_customization' build argument 'catkin_cmake_args' from command line to 'None'
+[0.284s] Level 5:colcon.colcon_core.verb:set package 'clearpath_customization' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.285s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_customization' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_customization', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_customization', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_customization', 'symlink_install': True, 'test_result_base': None}
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators_description' build argument 'cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators_description' build argument 'cmake_target' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.285s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_manipulators_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_manipulators_description', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_manipulators_description', 'symlink_install': True, 'test_result_base': None}
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_motor_msgs' build argument 'cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_motor_msgs' build argument 'cmake_target' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_motor_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_motor_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_motor_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_motor_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_motor_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_motor_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'clearpath_motor_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.285s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_motor_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_motor_msgs', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_msgs/clearpath_motor_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_mounts_description' build argument 'cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_mounts_description' build argument 'cmake_target' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_mounts_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_mounts_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_mounts_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_mounts_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_mounts_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_mounts_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_mounts_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.286s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_mounts_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_mounts_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_mounts_description', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_mounts_description', 'symlink_install': True, 'test_result_base': None}
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_description' build argument 'cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_description' build argument 'cmake_target' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.286s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_platform_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_platform_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_platform_description', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_platform_description', 'symlink_install': True, 'test_result_base': None}
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_msgs' build argument 'cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_msgs' build argument 'cmake_target' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.286s] Level 5:colcon.colcon_core.verb:set package 'clearpath_platform_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.286s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_platform_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_msgs/clearpath_platform_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'clearpath_sensors_description' build argument 'cmake_args' from command line to 'None'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'clearpath_sensors_description' build argument 'cmake_target' from command line to 'None'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'clearpath_sensors_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'clearpath_sensors_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'clearpath_sensors_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'clearpath_sensors_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'clearpath_sensors_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'clearpath_sensors_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'clearpath_sensors_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.287s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_sensors_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_sensors_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_sensors_description', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_sensors_description', 'symlink_install': True, 'test_result_base': None}
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'hospital_ui' build argument 'cmake_args' from command line to 'None'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'hospital_ui' build argument 'cmake_target' from command line to 'None'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'hospital_ui' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'hospital_ui' build argument 'cmake_clean_cache' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'hospital_ui' build argument 'cmake_clean_first' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'hospital_ui' build argument 'cmake_force_configure' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'hospital_ui' build argument 'ament_cmake_args' from command line to 'None'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'hospital_ui' build argument 'catkin_cmake_args' from command line to 'None'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'hospital_ui' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.287s] DEBUG:colcon.colcon_core.verb:Building package 'hospital_ui' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/hospital_ui', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/hospital_ui', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/hospital_ui', 'symlink_install': True, 'test_result_base': None}
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'jackal_waypoints' build argument 'cmake_args' from command line to 'None'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'jackal_waypoints' build argument 'cmake_target' from command line to 'None'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'jackal_waypoints' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'jackal_waypoints' build argument 'cmake_clean_cache' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'jackal_waypoints' build argument 'cmake_clean_first' from command line to 'False'
+[0.287s] Level 5:colcon.colcon_core.verb:set package 'jackal_waypoints' build argument 'cmake_force_configure' from command line to 'False'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'jackal_waypoints' build argument 'ament_cmake_args' from command line to 'None'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'jackal_waypoints' build argument 'catkin_cmake_args' from command line to 'None'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'jackal_waypoints' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.288s] DEBUG:colcon.colcon_core.verb:Building package 'jackal_waypoints' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/jackal_waypoints', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/jackal_waypoints', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/jackal_waypoints', 'symlink_install': True, 'test_result_base': None}
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_args' from command line to 'None'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_target' from command line to 'None'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.288s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_docking_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/opennav_docking_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/opennav_docking_msgs', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_docking_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_msgs' build argument 'cmake_args' from command line to 'None'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_msgs' build argument 'cmake_target' from command line to 'None'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.288s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_following_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/opennav_following_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/opennav_following_msgs', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_following_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.288s] Level 5:colcon.colcon_core.verb:set package 'clearpath_control' build argument 'cmake_args' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_control' build argument 'cmake_target' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.289s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_control', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_control', 'symlink_install': True, 'test_result_base': None}
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_description' build argument 'cmake_args' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_description' build argument 'cmake_target' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.289s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_description', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_description', 'symlink_install': True, 'test_result_base': None}
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_diagnostics' build argument 'cmake_args' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_diagnostics' build argument 'cmake_target' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_diagnostics' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_diagnostics' build argument 'cmake_clean_cache' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_diagnostics' build argument 'cmake_clean_first' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_diagnostics' build argument 'cmake_force_configure' from command line to 'False'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_diagnostics' build argument 'ament_cmake_args' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_diagnostics' build argument 'catkin_cmake_args' from command line to 'None'
+[0.289s] Level 5:colcon.colcon_core.verb:set package 'clearpath_diagnostics' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.289s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_diagnostics' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_diagnostics', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_diagnostics', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_diagnostics', 'symlink_install': True, 'test_result_base': None}
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators' build argument 'cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators' build argument 'cmake_target' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators' build argument 'cmake_clean_cache' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators' build argument 'cmake_clean_first' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators' build argument 'cmake_force_configure' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators' build argument 'ament_cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators' build argument 'catkin_cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_manipulators' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.290s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_manipulators' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_manipulators', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_manipulators', 'symlink_install': True, 'test_result_base': None}
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_msgs' build argument 'cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_msgs' build argument 'cmake_target' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'clearpath_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.290s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_msgs', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_msgs/clearpath_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_bt' build argument 'cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_bt' build argument 'cmake_target' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_bt' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_bt' build argument 'cmake_clean_cache' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_bt' build argument 'cmake_clean_first' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_bt' build argument 'cmake_force_configure' from command line to 'False'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_bt' build argument 'ament_cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_bt' build argument 'catkin_cmake_args' from command line to 'None'
+[0.290s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_bt' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.291s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_docking_bt' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/opennav_docking_bt', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/opennav_docking_bt', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_docking_bt', 'symlink_install': True, 'test_result_base': None}
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_target' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_clean_cache' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_clean_first' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'cmake_force_configure' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'ament_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'catkin_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking_core' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.291s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_docking_core' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/opennav_docking_core', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/opennav_docking_core', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_docking_core', 'symlink_install': True, 'test_result_base': None}
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_bt' build argument 'cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_bt' build argument 'cmake_target' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_bt' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_bt' build argument 'cmake_clean_cache' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_bt' build argument 'cmake_clean_first' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_bt' build argument 'cmake_force_configure' from command line to 'False'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_bt' build argument 'ament_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_bt' build argument 'catkin_cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_bt' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.291s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_following_bt' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/opennav_following_bt', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/opennav_following_bt', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_following_bt', 'symlink_install': True, 'test_result_base': None}
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_demo' build argument 'cmake_args' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_demo' build argument 'cmake_target' from command line to 'None'
+[0.291s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_following_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.292s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_following_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/opennav_following_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/opennav_following_demo', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_following_demo', 'symlink_install': True, 'test_result_base': None}
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_common' build argument 'cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_common' build argument 'cmake_target' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_common' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_common' build argument 'cmake_clean_cache' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_common' build argument 'cmake_clean_first' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_common' build argument 'cmake_force_configure' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_common' build argument 'ament_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_common' build argument 'catkin_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_common' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.292s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_generator_common' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_generator_common', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_generator_common', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_generator_common', 'symlink_install': True, 'test_result_base': None}
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_target' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_clean_cache' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_clean_first' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'cmake_force_configure' from command line to 'False'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'ament_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'catkin_cmake_args' from command line to 'None'
+[0.292s] Level 5:colcon.colcon_core.verb:set package 'opennav_docking' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.292s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_docking' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/opennav_docking', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/opennav_docking', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_docking', 'symlink_install': True, 'test_result_base': None}
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_common' build argument 'cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_common' build argument 'cmake_target' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_common' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_common' build argument 'cmake_clean_cache' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_common' build argument 'cmake_clean_first' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_common' build argument 'cmake_force_configure' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_common' build argument 'ament_cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_common' build argument 'catkin_cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_common' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.293s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_common' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_common', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_common', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_common', 'symlink_install': True, 'test_result_base': None}
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_gz' build argument 'cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_gz' build argument 'cmake_target' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_gz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_gz' build argument 'cmake_clean_cache' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_gz' build argument 'cmake_clean_first' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_gz' build argument 'cmake_force_configure' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_gz' build argument 'ament_cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_gz' build argument 'catkin_cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'clearpath_generator_gz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.293s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_generator_gz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_generator_gz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_generator_gz', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_simulator/clearpath_generator_gz', 'symlink_install': True, 'test_result_base': None}
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'opennav_following' build argument 'cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'opennav_following' build argument 'cmake_target' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'opennav_following' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'opennav_following' build argument 'cmake_clean_cache' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'opennav_following' build argument 'cmake_clean_first' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'opennav_following' build argument 'cmake_force_configure' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'opennav_following' build argument 'ament_cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'opennav_following' build argument 'catkin_cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'opennav_following' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.293s] DEBUG:colcon.colcon_core.verb:Building package 'opennav_following' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/opennav_following', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/opennav_following', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_following', 'symlink_install': True, 'test_result_base': None}
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_gz' build argument 'cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_gz' build argument 'cmake_target' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_gz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_gz' build argument 'cmake_clean_cache' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_gz' build argument 'cmake_clean_first' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_gz' build argument 'cmake_force_configure' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_gz' build argument 'ament_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_gz' build argument 'catkin_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_gz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.294s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_gz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_gz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_gz', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_simulator/clearpath_gz', 'symlink_install': True, 'test_result_base': None}
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_simulator' build argument 'cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_simulator' build argument 'cmake_target' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_simulator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_simulator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_simulator' build argument 'cmake_clean_first' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_simulator' build argument 'cmake_force_configure' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_simulator' build argument 'ament_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_simulator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'clearpath_simulator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.294s] DEBUG:colcon.colcon_core.verb:Building package 'clearpath_simulator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hayoubi23/clearpath_ws/build/clearpath_simulator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hayoubi23/clearpath_ws/install/clearpath_simulator', 'merge_install': False, 'path': '/home/hayoubi23/clearpath_ws/src/clearpath_simulator/clearpath_simulator', 'symlink_install': True, 'test_result_base': None}
+[0.294s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.295s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.295s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_manipulators_description' with build type 'ament_cmake'
+[0.296s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_manipulators_description'
+[0.297s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.297s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.297s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.302s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/clearpath_msgs/clearpath_platform_msgs' with build type 'ament_cmake'
+[0.302s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hayoubi23/clearpath_ws/src/clearpath_msgs/clearpath_platform_msgs'
+[0.302s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.302s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.306s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_bt_joy' with build type 'ament_python'
+[0.306s] Level 1:colcon.colcon_core.shell:create_environment_hook('clearpath_bt_joy', 'ament_prefix_path')
+[0.306s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy/share/clearpath_bt_joy/hook/ament_prefix_path.ps1'
+[0.307s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy/share/clearpath_bt_joy/hook/ament_prefix_path.dsv'
+[0.307s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy/share/clearpath_bt_joy/hook/ament_prefix_path.sh'
+[0.307s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.307s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.311s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_mounts_description' with build type 'ament_cmake'
+[0.311s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_mounts_description'
+[0.311s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.311s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.315s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_platform_description' with build type 'ament_cmake'
+[0.316s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_platform_description'
+[0.316s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.316s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.319s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_sensors_description' with build type 'ament_cmake'
+[0.320s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_sensors_description'
+[0.320s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.320s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.324s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/clearpath_config' with build type 'ament_python'
+[0.324s] Level 1:colcon.colcon_core.shell:create_environment_hook('clearpath_config', 'ament_prefix_path')
+[0.324s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/hook/ament_prefix_path.ps1'
+[0.324s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/hook/ament_prefix_path.dsv'
+[0.324s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hayoubi23/clearpath_ws/install/clearpath_config/share/clearpath_config/hook/ament_prefix_path.sh'
+[0.325s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.325s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.328s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_docking_msgs' with build type 'ament_cmake'
+[0.329s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_docking_msgs'
+[0.329s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.329s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.333s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_following_msgs' with build type 'ament_cmake'
+[0.333s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hayoubi23/clearpath_ws/src/opennav_docking/opennav_following_msgs'
+[0.333s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.333s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.337s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/clearpath_msgs/clearpath_motor_msgs' with build type 'ament_cmake'
+[0.337s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hayoubi23/clearpath_ws/src/clearpath_msgs/clearpath_motor_msgs'
+[0.337s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.337s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.340s] INFO:colcon.colcon_ros.task.catkin.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/apriltag_ros/apriltag_ros' with build type 'catkin'
+[0.341s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hayoubi23/clearpath_ws/src/apriltag_ros/apriltag_ros'
+[0.341s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.341s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.345s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_customization' with build type 'ament_cmake'
+[0.345s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_customization'
+[0.345s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.345s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.353s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description -- -j12 -l12
+[0.355s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs -- -j12 -l12
+[0.548s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/hayoubi23/clearpath_ws/src/clearpath_common/clearpath_bt_joy'
+[0.549s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.549s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.554s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_mounts_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_mounts_description -- -j12 -l12
+[0.556s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_platform_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_platform_description -- -j12 -l12
+[0.557s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_sensors_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_sensors_description -- -j12 -l12
+[0.758s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/hayoubi23/clearpath_ws/src/clearpath_config'
+[0.758s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.758s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.764s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/opennav_docking_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/opennav_docking_msgs -- -j12 -l12
+[0.765s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/opennav_following_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/opennav_following_msgs -- -j12 -l12
+[0.767s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_motor_msgs -- -j12 -l12
+[0.768s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/apriltag_ros': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hayoubi23/clearpath_ws/src/apriltag_ros/apriltag_ros -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/hayoubi23/clearpath_ws/install/apriltag_ros
+[0.770s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_customization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_customization -- -j12 -l12
+[0.776s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description -- -j12 -l12
+[0.785s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_manipulators_description
+[0.785s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs -- -j12 -l12
+[0.786s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(clearpath_platform_msgs)
+[0.789s] Level 1:colcon.colcon_core.environment:checking '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs' for CMake module files
+[0.790s] Level 1:colcon.colcon_core.environment:checking '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs' for CMake config files
+[0.791s] Level 1:colcon.colcon_core.shell:create_environment_hook('clearpath_platform_msgs', 'cmake_prefix_path')
+[0.792s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/hook/cmake_prefix_path.ps1'
+[0.792s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/hook/cmake_prefix_path.dsv'
+[0.793s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/hook/cmake_prefix_path.sh'
+[0.793s] Level 1:colcon.colcon_core.environment:checking '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/lib'
+[0.794s] Level 1:colcon.colcon_core.shell:create_environment_hook('clearpath_platform_msgs', 'ld_library_path_lib')
+[0.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/hook/ld_library_path_lib.ps1'
+[0.795s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/hook/ld_library_path_lib.dsv'
+[0.796s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/hook/ld_library_path_lib.sh'
+[0.797s] Level 1:colcon.colcon_core.environment:checking '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/bin'
+[0.797s] Level 1:colcon.colcon_core.environment:checking '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/lib/pkgconfig/clearpath_platform_msgs.pc'
+[0.798s] Level 1:colcon.colcon_core.environment:checking '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/lib/python3.12/site-packages'
+[0.798s] Level 1:colcon.colcon_core.shell:create_environment_hook('clearpath_platform_msgs', 'pythonpath')
+[0.798s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/hook/pythonpath.ps1'
+[0.799s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/hook/pythonpath.dsv'
+[0.799s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/hook/pythonpath.sh'
+[0.800s] Level 1:colcon.colcon_core.environment:checking '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/bin'
+[0.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/package.ps1'
+[0.802s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/package.dsv'
+[0.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/package.sh'
+[0.803s] INFO:colcon.colcon_core.shell:Creating package script '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/package.bash'
+[0.804s] INFO:colcon.colcon_core.shell:Creating package script '/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/clearpath_platform_msgs/package.zsh'
+[0.805s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hayoubi23/clearpath_ws/install/clearpath_platform_msgs/share/colcon-core/packages/clearpath_platform_msgs)
+[0.807s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_mounts_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_mounts_description -- -j12 -l12
+[0.808s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_mounts_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_mounts_description
+[0.809s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_platform_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_platform_description -- -j12 -l12
+[0.810s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_platform_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_platform_description
+[0.810s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_sensors_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_sensors_description -- -j12 -l12
+[0.812s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_sensors_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hayoubi23/clearpath_ws/build/clearpath_sensors_description
+[8.895s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[8.895s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[8.895s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[8.896s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[8.902s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[8.902s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[8.902s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[8.913s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[8.913s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hayoubi23/clearpath_ws/install/local_setup.ps1'
+[8.913s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hayoubi23/clearpath_ws/install/_local_setup_util_ps1.py'
+[8.914s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hayoubi23/clearpath_ws/install/setup.ps1'
+[8.916s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hayoubi23/clearpath_ws/install/local_setup.sh'
+[8.916s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hayoubi23/clearpath_ws/install/_local_setup_util_sh.py'
+[8.916s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hayoubi23/clearpath_ws/install/setup.sh'
+[8.918s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hayoubi23/clearpath_ws/install/local_setup.bash'
+[8.918s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hayoubi23/clearpath_ws/install/setup.bash'
+[8.919s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hayoubi23/clearpath_ws/install/local_setup.zsh'
+[8.920s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hayoubi23/clearpath_ws/install/setup.zsh'

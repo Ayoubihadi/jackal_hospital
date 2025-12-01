@@ -1,0 +1,46 @@
+[0.510s] Invoking command in '/home/hayoubi23/clearpath_ws/build/auto_marker_docking': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hayoubi23/clearpath_ws/src/auto_marker_docking -DCMAKE_INSTALL_PREFIX=/home/hayoubi23/clearpath_ws/install/auto_marker_docking
+[1.103s] -- The C compiler identification is GNU 13.3.0
+[1.103s] -- The CXX compiler identification is GNU 13.3.0
+[1.103s] -- Detecting C compiler ABI info
+[1.103s] -- Detecting C compiler ABI info - done
+[1.103s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.103s] -- Detecting C compile features
+[1.103s] -- Detecting C compile features - done
+[1.103s] -- Detecting CXX compiler ABI info
+[1.103s] -- Detecting CXX compiler ABI info - done
+[1.104s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.104s] -- Detecting CXX compile features
+[1.104s] -- Detecting CXX compile features - done
+[1.104s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.104s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.191s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.269s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.292s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.321s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.352s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.487s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.493s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.619s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.645s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.684s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.852s] -- Configuring incomplete, errors occurred!
+[1.852s] [31mCMake Error at CMakeLists.txt:14 (find_package):
+[1.852s]   By not providing "Findauto_marker_docking_interface.cmake" in
+[1.852s]   CMAKE_MODULE_PATH this project has asked CMake to find a package
+[1.853s]   configuration file provided by "auto_marker_docking_interface", but CMake
+[1.853s]   did not find one.
+[1.853s] 
+[1.853s]   Could not find a package configuration file provided by
+[1.853s]   "auto_marker_docking_interface" with any of the following names:
+[1.853s] 
+[1.853s]     auto_marker_docking_interfaceConfig.cmake
+[1.853s]     auto_marker_docking_interface-config.cmake
+[1.854s] 
+[1.854s]   Add the installation prefix of "auto_marker_docking_interface" to
+[1.854s]   CMAKE_PREFIX_PATH or set "auto_marker_docking_interface_DIR" to a directory
+[1.854s]   containing one of the above files.  If "auto_marker_docking_interface"
+[1.854s]   provides a separate development package or SDK, be sure it has been
+[1.854s]   installed.
+[1.854s] 
+[1.854s] [0m
+[1.865s] Invoked command in '/home/hayoubi23/clearpath_ws/build/auto_marker_docking' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hayoubi23/clearpath_ws/src/auto_marker_docking -DCMAKE_INSTALL_PREFIX=/home/hayoubi23/clearpath_ws/install/auto_marker_docking

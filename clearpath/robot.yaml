@@ -1,0 +1,109 @@
+serial_number: j100-0001
+version: 0
+system:
+  ros2:
+    namespace: j100_0001
+    domain_id: 0
+    workspaces:
+      - "/home/hayoubi23/clearpath_ws/install/setup.bash"
+
+platform:
+  model: jackal
+
+# ---- SUPPORT CAPTEURS ----
+mounts:
+  # Dual posts pour le support du LiDAR 3D
+  post:
+    - parent: default_mount
+      xyz: [0.0, 0.0, 0.0]
+      rpy: [0.0, 0.0, 0.0]
+      model: dual           # deux montants
+      spacing: 0.12         # ±0.06 de chaque côté
+      height: 0.0976        # pile sous le disque (bottom disque à 0.0976)
+      
+    - parent: base_link
+      xyz: [0.17, 0.0, 0.0]     # position centré sous la caméra (avant du robot)
+      rpy: [0.0, 0.0, 0.0]
+      model: single
+      height: 0.19              # monte jusqu'à la base de la caméra
+
+links:
+  cylinder:
+    - name: lidar_support_plate_disk
+      parent: default_mount
+      radius: 0.06          # Ø 120 mm
+      length: 0.005         # épaisseur 5 mm
+      xyz: [0.0, 0.0, 0.1001]   # centre disque (top à ~0.1026, bottom à ~0.0976)
+      rpy: [0.0, 0.0, 0.0]
+  mesh:
+    - name: mesh_name
+      parent: base_link
+      xyz: [0.017, 0.0, -0.068]
+      rpy: [0.0, 0.0, -1.57]
+      visual:
+        path:  /home/hayoubi23/tajrube/bras.stl # or /absolute/path/to/mesh.stl
+
+# ---- CAPTEURS ----
+sensors:
+  # 3D LiDAR ~ RS16 (plugin Velodyne-like)
+  lidar3d:
+    - model: velodyne_lidar
+      frame_id: rs_lidar_link
+      parent: default_mount
+      xyz: [0.0, 0.0, 0.10135]   # 0.060 + 0.0827/2
+      rpy: [0.0, 0.0, 0.0]
+      urdf_enabled: true
+      launch_enabled: true
+      params:
+        update_rate: 10
+        horizontal_fov: 6.283
+        horiz_samples: 1024
+        vert_samples: 16
+        vert_min: -0.2618
+        vert_max:  0.2618
+        range_min: 0.5
+        range_max: 100.0
+
+  # 2D LiDAR ~ RPLIDAR A3
+  lidar2d:
+    - model: hokuyo_ust
+      frame_id: rplidar_link
+      parent: default_mount
+      xyz: [0.0, 0.0, 0.16320]   # 0.060 + 0.0827 + 0.041/2
+      rpy: [0.0, 0.0, 0.0]
+      urdf_enabled: true
+      launch_enabled: true
+      params:
+        update_rate: 15
+        horizontal_fov: 6.283
+        samples: 1600
+        range_min: 0.15
+        range_max: 25.0
+  imu:
+    - model: phidgets_spatial
+      frame_id: imu_link
+      parent: base_link
+      xyz: [0.0, 0.0, 0.10]
+      rpy: [0.0, 0.0, 0.0]
+      urdf_enabled: true
+      launch_enabled: true
+
+  # Caméra Intel RealSense D435 montée à l’avant
+  camera:
+    - model: intel_realsense
+      frame_id: realsense_link
+      parent: base_link
+      xyz: [0.18, 0.0, 0.19]      # position exacte au-dessus du post single
+      rpy: [0.0, 0.0, 0.0]
+      urdf_enabled: true
+      launch_enabled: true
+      ros_parameters:
+        intel_realsense:
+          camera_name: camera_0
+          device_type: d435
+          serial_no: "0"
+          enable_color: true
+          rgb_camera.color_profile: "640,480,30"
+          enable_depth: true
+          depth_module.depth_profile: "640,480,15"
+          pointcloud.enable: true

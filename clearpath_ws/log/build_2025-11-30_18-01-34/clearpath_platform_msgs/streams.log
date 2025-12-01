@@ -1,0 +1,9 @@
+[0.053s] Invoking command in '/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs -- -j12 -l12
+[0.470s] [  0%] Built target clearpath_platform_msgs__rosidl_generator_type_description
+[0.471s] [  0%] Built target clearpath_platform_msgs__cpp
+[0.471s] failed to create symbolic link '/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs/ament_cmake_python/clearpath_platform_msgs/clearpath_platform_msgs' because existing path cannot be removed: Is a directory
+[0.471s] gmake[2]: *** [CMakeFiles/ament_cmake_python_symlink_clearpath_platform_msgs.dir/build.make:70: CMakeFiles/ament_cmake_python_symlink_clearpath_platform_msgs] Error 1
+[0.472s] gmake[1]: *** [CMakeFiles/Makefile2:452: CMakeFiles/ament_cmake_python_symlink_clearpath_platform_msgs.dir/all] Error 2
+[0.472s] gmake[1]: *** Waiting for unfinished jobs....
+[0.472s] gmake: *** [Makefile:146: all] Error 2
+[0.483s] Invoked command in '/home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hayoubi23/clearpath_ws/install/jackal_waypoints:/home/hayoubi23/clearpath_ws/install/hospital_ui:/home/hayoubi23/clearpath_ws/install/clearpath_config:/home/hayoubi23/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hayoubi23/clearpath_ws/build/clearpath_platform_msgs -- -j12 -l12
